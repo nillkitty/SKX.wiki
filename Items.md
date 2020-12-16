@@ -1,5 +1,3 @@
-# **Items**
-
 The following items are currently supported by SKX and can be placed into any level (though obviously items not intended for the Classic story are out of place in the original).
 
 Here is a brief explanation of some of the flags shown in the **Notes** columns:
