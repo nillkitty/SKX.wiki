@@ -2,8 +2,8 @@
 This page documents the built in classes deriving from `SKX.GameObject` 
 and their implementation.
 
-| Class | ObjType | Enemy Class | Rewards
-|--|--|--
+| Class | ObjType | Enemy Class | Rewards |
+|--|--|--|--|
 |Burns | Burns | 50 |
 |Dana | Dana | 50 | 
 |Demonhead | Demonhead | 0 | 500, 1K, 2K, Gold Crystal
@@ -50,7 +50,7 @@ in size for a limited amount of time.
 The red variant can be killed by making them fall.
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Blue Burns|Right|Any|Any
 |Red Burns|Left|Any|Any
 
@@ -62,7 +62,7 @@ point it will chaneg directions (while destroying the block if it's breakable).
 Demonheads will disappear after their TTL (time to live) reaches zero.
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Blue Demonhead|Left or Right|Any|None
 |White Demonhead|Left or Right|Any|AltGraphics
 
@@ -78,7 +78,7 @@ The Ghost is a simple enemy that moves back and forth (or up and down),  reversi
 when it runs into a solid wall (while breaking it, if it's breakable).
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Ghost|Left or Right|Any|None
 |Wyvern|Left or Right|Any|AltGraphics
 |Nuel|Up or Down|Any|None
@@ -89,7 +89,7 @@ but instead of firing at Dana,  the Goblin will charge toward him if Dana is
 vertically at the same level as the Goblin and the Goblin is facing Dana.
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Goblin|Left or Right|Any|None
 |Wizard|Left or Right|Any|AltGraphics
 
@@ -100,7 +100,7 @@ repeatedly at a set speed while the fire-breathing variant will sit idle until
 Dana or a breakable block pass in front of it.
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Fire-shooting Panel Monster|Up, Down, Left, or Right|Any|None
 |Fire-breathing Panel Monster|Up, Down, Left, or Right|Any|Clockwise
 
@@ -114,7 +114,7 @@ within proximity.
 Sparkies are electrical enemies that crawl along walls at varying speeds.  
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Counter-clockwise Sparky|Up, Down, Left, or Right|Any|None
 |Clockwise Sparkyk|Up, Down, Left, or Right|Any|Clockwise
 
@@ -163,7 +163,7 @@ Normal fairies increase Dana's fairy count (stored in the [Sesh](Sesh)), and yie
 reaches 10, but a very special Fairy variant, Princess Lihita, exits the room when collected by Dana.
 
 |Variant|Direction|Speed|Flags
-|--|--|--|--|--
+|--|--|--|--|
 |Fairy|Left or Right|Any|None
 |Princess|Left or Right|Any|DropKey
 
