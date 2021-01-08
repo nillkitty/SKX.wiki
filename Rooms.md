@@ -91,7 +91,7 @@ Determines which song is used for the room.
 ##### Audio Effect
 Determines which dynamic audio effect is in use in the room.
 
-| ID | Song |
-|--|--|
-| 0 | Normal level
-| 1 | Hidden level
+| ID | Name | Special Sauce
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+| 0 | None | LF0=Life, LP1=Life\*2-1, LF1=Life\*-1.5
+| 1 | Special Room | F0=dana.x, F1=dana.y, F2=0.75, LF0=Life\*-1, LF1=Life\*-1.5, LP1=Life\*2-1, LF2=Life\*-1.5

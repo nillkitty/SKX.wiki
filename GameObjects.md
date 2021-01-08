@@ -1,4 +1,3 @@
-# **Objects**
 This page documents the built in classes deriving from `SKX.GameObject` 
 and their implementation.
 

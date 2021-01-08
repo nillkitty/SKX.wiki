@@ -18,7 +18,7 @@
 
 ##### Mechanics
 * ![01](cells/01.png) [Rooms and Layouts](Rooms) 
-* ![05](cells/30.png) [Objects](Objects)
+* ![05](cells/30.png) [Objects](ObjectPlacement)
 * ![03](cells/03.png) [Keys and Doors](Keys)
 * ![05](cells/05.png) [Spawns](Spawns)
 * ![05](cells/51.png) [Spells](Spells)
