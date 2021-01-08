@@ -25,13 +25,13 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
 | ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
-| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty`
+| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
 
 
 ## **Core Gameplay Elements**
 | Item | Cell ID | Name | Description | Notes
 |--|--|--|--|--|
-| ![07](cells/07.png) | `7` | Key | Opens one or more doors when Dana collects it. | `Inventory` `Key` `Dense`
+| ![07](cells/07.png) | `7` | Key | Opens one or more doors when Dana collects it. | `Inventory` `Key` `Dense` `Persistent`
 | ![03](cells/03.png) | `3` | Closed Door | Opens when Dana finds the corresponding key | `Door` `Dense`
 | ![04](cells/04.png) | `4` | Open Door | Transports Dana to a different room (exits the room) | `Door`  `Dense`
 | ![77](cells/77.png) | `77` | Closed Shadow Door | Opens when Dana finds the corresponding hidden key | `Door` `Dense`
@@ -56,7 +56,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![0D](cells/0D.png) | `D` | Double Gold Coin | 50,000 pts
 | ![20](cells/20.png) | `20` | Crane | 100,000 pts
 | ![21](cells/21.png) | `21` | Mighty Coin | 200,000 pts
-| ![1D](cells/1D.png) | `1D` | Gold Sphinx | 500,000 pts 
+| ![1D](cells/1D.png) | `1D` | Gold Sphinx | 500,000 pts | `FirstTry` 
 | ![22](cells/22.png) | `22` | King Tut | 1,000,000 pts
 | ![107](cells/107.png) | `107` | Reward 100 | 100 pts
 | ![108](cells/108.png) | `108` | Reward 200 | 200 pts
@@ -94,13 +94,13 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![1A](cells/1A.png) | `1A` | | Gold Hourglass of Norm | Sets Dana's life to 5,000
 | ![50](cells/50.png) | `50` | | Hourglass of Alexis | Destroys active spawn points
 | ![1B](cells/1B.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
-| ![23](cells/23.png) | `23` | 500,000 | Gold Lamp | Gives Dana a 1-up
-| ![110](cells/110.png) | `110` | | Medicine of Mapros (dropped) | Gives Dana a 1-up
-| ![24](cells/24.png) | `24` | | Medicine of Mapros | Gives Dana a 1-up
-| ![25](cells/25.png) | `25` | | Medicine of Manos | Gives Dana a 5-up
+| ![23](cells/23.png) | `23` | 500,000 | Gold Lamp | Gives Dana a 1-up | `FirstTry`
+| ![110](cells/110.png) | `110` | | Medicine of Mapros (dropped) | Gives Dana a 1-up | `FirstTry`
+| ![24](cells/24.png) | `24` | | Medicine of Mapros | Gives Dana a 1-up | `FirstTry`
+| ![25](cells/25.png) | `25` | | Medicine of Manos | Gives Dana a 5-up | `FirstTry`
 | ![26](cells/26.png) | `26` | | Gold Wing | Skips Dana ahead in the story upon exiting the room
 | ![51](cells/51.png) | `51` | | Mystery Spell | Invokes a location-specific magic spell
-| ![52](cells/52.png) | `52` | 500,000 | Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up
+| ![52](cells/52.png) | `52` | 500,000 | Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up | `FirstTry`
 | ![144](cells/144.png) | `144` | | Heart of A&nbsp;e&nbsp;s&nbsp;t&nbsp;h&nbsp;e&nbsp;t&nbsp;i&nbsp;c&nbsp;s | Turns on vapour mode
 | ![71](cells/71.png) | `71` | | Medicine of Maronna | Destroys enemies of classes 0 and 1
 | ![73](cells/73.png) | `73` | | Medicine of Sepulveda | Destroys enemies of classes 0 through 2
@@ -114,9 +114,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | Item | Cell ID | Name | Description | Notes
 |--|--|--|--|--|
 | ![121](cells/121.png) | `121` | Key of Solomon | Ends the game 
-| ![1C](cells/1C.png) | `1C` | Seal of Solomon | Story Element | `Inventory`
-| ![2A](cells/2A.png) | `2A` | Page of Space | Story element | `Inventory`
-| ![2B](cells/2B.png) | `2B` | Page of Time | Story element | `Inventory`
+| ![1C](cells/1C.png) | `1C` | Seal of Solomon | Story Element | `Inventory` `Persistent`
+| ![2A](cells/2A.png) | `2A` | Page of Space | Story element | `Inventory` `Persistent`
+| ![2B](cells/2B.png) | `2B` | Page of Time | Story element | `Inventory` `Persistent`
 | ![2C](cells/2C.png) | `2C` | Shrine of Aries | Story element | `Inventory` `Shrine`
 | ![2D](cells/2D.png) | `2D` | Shrine of Taurus | Story element | `Inventory` `Shrine`
 | ![2E](cells/2E.png) | `2E` | Shrine of Gemini | Story element | `Inventory` `Shrine`

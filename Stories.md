@@ -1,0 +1,18 @@
+
+## Stories
+
+### [Classic](Classic)
+The original story; the 52 original levels with all of the original gameplay logic.  The story concludes after you uncover Solomon's Key after Room 48.
+
+### [Classic+](Plus)
+A massive expansion of the original story;  256 levels with new items and new enemies, incorporating the original 52 levels with updates, added secrets, and interesting new gameplay mechanics.
+
+### Test
+The **Test** story is accessible from debug mode and is used as an area to save test rooms without interfering with the included stories.
+
+## Difficulty Options
+| Difficulty | Starting Lives | Scroll Size | Fireball Range
+|--|--|--|--|
+| Normal | 3 | 3 | 16 half-blocks
+| Easy | 5 | 5 | 20 half-blocks
+| Difficult | 3 | 1 | 16 half-blocks
