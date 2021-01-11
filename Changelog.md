@@ -1,4 +1,4 @@
-## **BETA 0.4** ()
+## **BETA 0.4** (1/11/21)
 * The directory created to store local files will now be created at `~/Library/Application Support/SKX` on macOS and `~/SKX` on Linux.  Windows continues to use `%APPDATA%\SKX`.
 * Music/fairies audio now fades when the Game fades to/from black
 * Fixed bug with centered text off by 8 pixels
