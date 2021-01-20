@@ -26,8 +26,8 @@ and their implementation.
 
 ## **Abstract**
 ### GameObject
-This is the base class for all game objects and every game other object derives
-from it directly or indirectly
+This is the base class for all game objects and every other object type derives
+from it directly or indirectly.
 
 ### FireBreather
 This base class provides logic for checking if Dana is within a specific proximity
@@ -46,7 +46,9 @@ The **Sparky** and **Fireball** classes inherit from Wallhugger.
 Flame enemy that just sits there.  If Dana casts magic on it,  it will reduce
 in size for a limited amount of time.
 
-The red variant can be killed by making them fall.
+The red variant can be killed by making them fall.  
+
+They will melt frozen blocks if they fall on them.
 
 |Variant|Direction|Speed|Flags
 |--|--|--|--|
@@ -56,9 +58,9 @@ The red variant can be killed by making them fall.
 ### Demonhead
 The Demonhead is a basic enemy that almost always spawns from a mirror,  falls until it lands on a
 solid surface, then moves in the direction it was in until it hits a block, at which
-point it will chaneg directions (while destroying the block if it's breakable).
+point it will change directions (while destroying the block it touched, if it's breakable).
 
-Demonheads will disappear after their TTL (time to live) reaches zero.
+Demonheads will disappear after their TTL (time to live) reaches zero, or if they fall off the bottom of the level.
 
 |Variant|Direction|Speed|Flags
 |--|--|--|--|
@@ -66,8 +68,8 @@ Demonheads will disappear after their TTL (time to live) reaches zero.
 |![](cells/11D.png) White Demonhead|Left or Right|Any|AltGraphics
 
 ### Gargoyle
-The Gargoyle is an enemy that will walk back and forth on it's platform and will stop and 
-shoot a fireball in the direction of Dana if he is witin 2 blocks of the Gargoyle
+The Gargoyle is an enemy that will walk back and forth on its platform and will stop and 
+shoot a fireball in the direction of Dana if he is within 2 blocks of the Gargoyle
 vertically and in the direction the Gargoyle is facing.
 
 Gargoyles can be killed by making them fall.
@@ -79,6 +81,11 @@ Gargoyles can be killed by making them fall.
 ### Ghost
 The Ghost is a simple enemy that moves back and forth (or up and down),  reversing direction
 when it runs into a solid wall (while breaking it, if it's breakable).
+
+* Nuels are Ghosts with the Direction set to Up or Down.  Nuels always face Dana.
+* Wyverns are Ghosts with the AltGraphics flag set.  
+
+If there is no wall to stop a ghost (or ceiling/floor to stop a Nuel) it will continue to wrap around the level in one direction indefinitely.
 
 |Variant|Direction|Speed|Flags
 |--|--|--|--|
@@ -99,7 +106,7 @@ vertically at the same level as the Goblin and the Goblin is facing Dana.
 ### Panel Monster
 The Panel Monster is a stationary monster that just sits on the wall or ceiling
 and attacks Dana from where it is.  The fire-shooting variant simply shoots fireballs
-repeatedly at a set speed while the fire-breathing variant will sit idle until
+repeatedly at a set rate (`Speed`) while the fire-breathing variant will sit idle until
 Dana or a breakable block pass in front of it.
 
 |Variant|Direction|Speed|Flags
@@ -126,7 +133,7 @@ Sparkies are electrical enemies that crawl along walls at varying speeds.
 |![](cells/D7.png) Clockwise Sparky|Up, Down, Left, or Right|Any|Clockwise
 
 ### EnemyFireball
-Spawned from enemies that shoot fireballs and travel in their initial direction
+These are spawned from enemies that shoot fireballs and travel in their initial direction
 until they hit a solid object or are destroyed by one of Dana's fireballs.
 
 If an Enemy Fireball hits a breakable block it will destroy it (and itself)
@@ -142,7 +149,7 @@ Dana's fireballs.
 
 ### Tongue
 Spawns from enemies that breathe fire for a moment while the monster is breathing.
-Will destroy any breakable blocks it collides with.
+Will destroy any breakable blocks it collides with.  Has no effect on ice.
 
 |Variant|Direction|Speed|Flags
 |--|--|--|--|
@@ -166,11 +173,14 @@ this is stored in the [Sesh](Sesh).  Red Crystals of Rad determine how many fire
 Dana can spawn concurrently in the world at the same time.  Initially, Dana
 can only have one concurrent fireball spell active.
 
-Fireballs will kill any object with an EnemyClass of 10 or lower (including fairies and Mighty Bomb Jack).
+Fireballs will kill any object with an EnemyClass of 10 or lower (including fairies and Mighty Bomb Jack), and
+will thaw any frozen blocks they come in contact with, and will not hug onto frozen blocks at all.
 
 ### Fairy
  Fairies are spawned at the door when Dana collects a bell.  On rare occasion Dana can find them already
-freed frollicking around a room.  If Dana collects a bell when no doors are accessible
+freed frollicking around a room.  
+
+If Dana collects a bell when no doors are accessible
 (because they're hidden, frozen, or encased in a block) the fairy will be queued until such time
 that the door is cleared.  Fairies will fly a pseudo-random path towards Dana changing path
 when colliding into walls.
@@ -188,7 +198,7 @@ reaches 10, but a very special Fairy variant, Princess Lihita, exits the room wh
 unlocked in certain rooms via very obtuse rituals.  Jack flails around the room
 jumping up and down in the general direction of Dana.  If Dana touches Jack,
 all enemies (technically all objects that are neither Dana nor Jack) are turned
-into Faires (including existing fairies -- carried over from the NES).
+into Fairies (including existing fairies).
 
 ### StarPath
 ![](cells/34.png) This object is used when a sparkling effect needs to be animated from one point
