@@ -10,6 +10,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 * `Dense` - The item is heavy and prevents a dirt block containing it from being destroyed from below
 * `Inventory` - The item is added to Dana's global inventory when he collects it
 * `FirstTry` - The item only appears on Dana's first attempt at a room
+* `Persistent` - Once Dana collects the item, he has it.  It won't show up again even across game overs.
 
 ## **Terrain**
 | Item | Cell ID | Name | Description | Notes
