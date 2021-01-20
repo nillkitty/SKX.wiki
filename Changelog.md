@@ -1,3 +1,10 @@
+## **BETA 0.8** (1/20/21)
+* Added a '!' to the character set/font, and it is now used on the Thank You screen (except in Classic mode)
+* Changed maximum valid room number to 0x2FF,  allowing for 768 theoretical rooms in a single story 
+* Moved all portable story arc rooms in Plus story (Solomon, Princess, Page/Space, Page/Time) to the 0x20X range rooms so that they're not taking up room numbers 49-53
+* Corrected some minor issues in some of the Plus story rooms
+* 
+
 ## **BETA 0.7** (1/20/21)
 * Implemented the true GDV calculation from the NES
 * Game sessions now store total number of fairies collected as well as flags to indicate whether the Princess or Solomon's Key has been saved

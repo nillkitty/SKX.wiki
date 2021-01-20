@@ -15,6 +15,7 @@
 ##### Tools
 * [Debug Mode](DebugMode)
 * [Level Editor](LevelEditor)
+* [Level Select](LevelSelect)
 
 ##### Mechanics
 * ![01](cells/01.png) [Rooms and Layouts](Rooms) 
