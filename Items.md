@@ -85,7 +85,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![15](cells/15.png) | `15` | 100 | Blue Crystal of Rad | Adds a half block's length to Dana's fireball range
 | ![0E](cells/0E.png) | `E` | 200 | Gold Crystal of Rad | Adds 2 blocks' length to Dana's fireball range
 | ![114](cells/114.png) | `114` | 200 | Gold Crystal of Rad (dropped) | Adds 2 blocks' length to Dana's fireball range
-| ![DA](cells/DA.png) | `DA` | 1,000 | Gold Crystal of Rad | Adds 2 blocks' length to Dana's fireball range
+| ![DA](cells/DA.png) | `DA` | 1,000 | Red Crystal of Rad | Allows Dana to have one additional fireball active simultaneously
 | ![10](cells/10.png) | `10` | |  Scroll | Adds a slot onto Dana's spell scroll 
 | ![113](cells/113.png) | `113` | | Scroll (dropped) | Adds a slot onto Dana's spell scroll 
 | ![11](cells/11.png) | `11` | | Bell | Spawns a fairy at a door (if a door is accessible)
