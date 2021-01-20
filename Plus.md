@@ -3,15 +3,15 @@ Plus mode incorporates slightly modified versions of the original 52 rooms from 
 ### Story
 Dana Duchovney, the smallest wizard in the East, was sent to find and return his daughter, 
 and the stolen Key of Solomon in 1987 by Yutra, the king of the fairies. 
-Dana succeeded in his mission, as you know, and freed all of the captured fairies,
+Dana succeeded in his mission and, as you know, freed all of the captured fairies,
 trapped all of the monsters, and returned the book to Lyrac where it belonged.
 
 Exactly 30 years later, Amarant, the architect of Constellation Space has returned to 
 seek revenge, using the magic of six cartouches from all over time and space to restore 
-the underground facility that once thrived to it's former state, and then some.   
+the underground facility that once thrived to its former state, and then some.   
 
 Queen Lihita has asked you and Adam, your young apprentice, to once again find and return the
- Key of Solomon, only this time you must defeat Amarant and collect the rare powerful treasures
+ Key of Solomon. Only this time, you must defeat Amarant and collect the rare powerful treasures
 they're using to revert space and time.
 
 ### Same old-Same old

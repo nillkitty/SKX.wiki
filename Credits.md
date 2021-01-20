@@ -11,3 +11,5 @@ Please support Tecmo by purchasing *Solomon's Key* for your favorite modern cons
 ## SKX
 * SKXis maintained and originally written by [**Nill**](https://github.com/nillkitty).
 * Vaporwave mode music "*Suburban Temples Brand Activation Message*" provided royalty-free by **Water Features**
+* Thanks to [**pellsson**](https://github.com/pellsson/nes_re) for the GDV formula
+* Thanks to Ryan Chapman for support and testing

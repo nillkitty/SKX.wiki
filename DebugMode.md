@@ -1,6 +1,7 @@
 Debug mode is very helpful during development and gives the developer control over a number of settings that aide in game code development.
 Activate debug mode by typing the letters "DEBUG" during the pause menu.
 
+## Debug HUD
 Once Debug Mode is active,  the following items will appear in the game's HUD:
 * X and Y position of the selected object (defaults to Dana)
 * X and Y velocity of the selected object (defaults to Dana)
@@ -13,21 +14,28 @@ Once Debug Mode is active,  the following items will appear in the game's HUD:
    * C - Crouching flag
    * U/D/L/R - Dana's collision detection in the up/down/left/right directions
 
-## **Debug Controls**
+## Debug Controls
+
+**Warping**
+
+Ctrl+Click anywhere in the level while debug mode is active to warp Dana to that position.
+
+**Debug Actions**
 
 The following additional key bindings will be active whenever the debug HUD is shown:
-| Key | Unmodified Action | Action when Shift is held |
+
+| Key | Unmodified Action | Action with Shift | Action with Ctrl
 |--|--|--|
-| F1 | Restart level | Restart game
-| F2 | Increase life | 
-| F4 | Switch story |
-| F5 | Open all doors | Next room
+| F1 | Restart level | Restart game | Record Demo
+| F2 | Increase life |  | Stop Demo Record
+| F4 | Switch story |  | Play Demo
+| F5 | Open all doors | Set Life to 2200 | Next room
 | F6 | Turn off debug mode
 | F7 | Pause game  |
-| F8 | Run game while held |
-| F9 | Single step frame by frame |
+| F8 | Fade In Test | Fade Out Test | Display GDV
+| F9 | Single step paused game frame by frame |
 | F10 | Toggle collision view | Toggle selected game object for collision |
-| F11 | Enter level editor (resets layout) | Enter level editor (preserves layout)
+| F11 | Enter level editor (resets layout) | Enter level editor (preserves layout) | Go to Level Select
 | F12 | Kill Dana | Time Over |
 | U / H | Game Dev Variable A +/-
 | J / I | Game Dev Variable B +/-
@@ -41,7 +49,7 @@ The following additional key bindings will be active whenever the debug HUD is s
 | B | Toggle hit boxes | Toggle hurt boxes
 | Y | Save Game Dev Variables
 
-## **Collision View**
+## Collision View
 Press F10 to toggle **Collision View**.   When collision view is active,  the following additional information is drawn to the gameplay area:
 * White rectangles representing game objects' hitboxes (collision area) (turn on with B key)
 * A Yellow rectangle shows the hitbox of the game object currently selected for collision view

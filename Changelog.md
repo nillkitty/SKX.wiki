@@ -1,3 +1,33 @@
+## **BETA 0.7** (1/20/21)
+* Implemented the true GDV calculation from the NES
+* Game sessions now store total number of fairies collected as well as flags to indicate whether the Princess or Solomon's Key has been saved
+* Ongoing story and plus mode work
+* Implemented Level Select/room management game mode
+* Pressing Ctrl+F8 in Debug mode now displays your current GDV
+* Fixed issue where building the game bundle did not include hexadecimal rooms
+* All completed rooms now included in embedded asset bundle
+* Fixed bug that allowed Dana to cast magic on a Burns even while it was falling/dying
+* Fixed jumping bug introduced in 0.6 where we were using .Pressed() instead of .Down()
+
+## **BETA 0.6** (1/15/21)
+* Added Demo recording and playback functionality
+* Implemented "attract mode" (auto demo playback from Title Screen)
+* Recorded the demo of Room 3 (from NES version) and also a demo of Room 1
+* New BundleItem class to describe per-story per-room assets in the embedded Bundle
+* Made Window Title more descriptive and fixed cases in which it wasn't updating
+* Building the bundle now includes levels and demos from the currently loaded bundle (merge)
+* Added a Level Editor menu option to build a bundle *without* the assets loaded from the current bundle
+* Added "Help" option to Level Editor menu
+* Up/Down key bindings now scroll Help text in addition to scroll wheel
+* Fixed a few key bounce issues when a menu triggered help text or another menu
+
+## **BETA 0.5** (1/11/21)
+* Fixed a bug in which layout of levels loaded from the internal asset bundle persist between instances of being loaded
+* Fixed a bug that occurred when a key opens no visible doors
+* Adjusted X pixel of a fairy on the "Thank you Dana" screen which was incorrectly adjusted previously based on the incorrect text centering logic
+* Fixed a bug that caused the "Level editor" menu item to not appear consistently
+* Published first draft of Wiki complete with reference section and story for Plus mode
+
 ## **BETA 0.4** (1/11/21)
 * The directory created to store local files will now be created at `~/Library/Application Support/SKX` on macOS and `~/SKX` on Linux.  Windows continues to use `%APPDATA%\SKX`.
 * Music/fairies audio now fades when the Game fades to/from black
