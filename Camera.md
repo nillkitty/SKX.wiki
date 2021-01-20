@@ -2,7 +2,7 @@ Rooms `17x14` and smaller always have a fixed viewport which mimics the original
 
 When a room is larger than this,  the room's `CameraMode` determines how the camera initially behaves (inspired by SMB3):
 * **Locked** - The camera doesn't move unless a Resize routine runs
-* **LockedUntilNear** - The camera is locked unless Dana starts go wander off-screen
+* **LockedUntilNear** - The camera is locked unless Dana starts to wander off-screen
 * **Unlocked** - The camera follows Dana freely
 
 The particulars of the camera (inspired by the Sonic 1-2-3 camera code) are:

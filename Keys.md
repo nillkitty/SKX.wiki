@@ -23,7 +23,7 @@ nothing game breaking will ever happen.
 
 ### Keys
 * Keys are shown during the room's intro sequence if they are visible or frozen.
-* Covered and hidden keys are not revealed to the player (as in the NES).
+* Covered and hidden keys are not revealed to the player (as on the NES).
 * If a key does not have any extended KeyInfo data associated with it,  collecting it will **open every door**.
 * If a key has KeyInfo associated with it,  it will open the door described by the KeyInfo.
 * If a key opens a door that's visible,  the normal animation plays and the doors open

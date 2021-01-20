@@ -9,6 +9,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 * `Frozen` - The cell is frozen and will thaw if fire comes into contact with it
 * `Dense` - The item is heavy and prevents a dirt block containing it from being destroyed from below
 * `Inventory` - The item is added to Dana's global inventory when he collects it
+* `FirstTry` - The item only appears on Dana's first attempt at a room
 
 ## **Terrain**
 | Item | Cell ID | Name | Description | Notes
