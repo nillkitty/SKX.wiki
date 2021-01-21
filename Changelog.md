@@ -1,5 +1,8 @@
 ## **BETA 0.8** (1/20/21)
+* Implemented Dana's apprentice Adam,  press the Magic button during the title screen in Plus mode to toggle characters
+* Implemented per-room property (Character) to give the ability to force Dana or Adam for a given room
 * Added a '!' to the character set/font, and it is now used on the Thank You screen (except in Classic mode)
+* Fixed a bug that was preventing Game Over (I thought it was a feature I added to debug mode, lol)
 * Changed maximum valid room number to 0x2FF,  allowing for 768 theoretical rooms in a single story 
 * Moved all portable story arc rooms in Plus story (Solomon, Princess, Page/Space, Page/Time) to the 0x20X range rooms so that they're not taking up room numbers 49-53
 * Corrected some minor issues in some of the Plus story rooms

@@ -60,6 +60,7 @@ Level mode is used to edit the grid cells that make up a room.   Each cell in th
 | / | | Select dynamic audio effect
 | . | | Select music for level
 | N | | Edit room name (optional)
+| P | | Toggle Dana/Adam character selection
 
 
 ## **Background Mode**

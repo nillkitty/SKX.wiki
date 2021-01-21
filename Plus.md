@@ -20,8 +20,8 @@ keys to open doors, entering doors to complete rooms (or "release" them, as the 
 
 Dana's job is to lead Adam through constellation space, using his past experience to try to
 identify the location of the items he's seeking.  To minimize the risk to the future of the
-fairy kingdom if they both become entrapped,  Dana and Adam have agreed to enter each room
-alone, using the (previously cleared) room before it as safe harbour during the quest.
+fairy kingdom if they both become entrapped,  Dana and Adam have agreed not to enter an
+unexplored room together.  
 
 ### Your Quest
 The full, prioritized list of what you've been sent into constellation space to retrieve is as
@@ -51,7 +51,7 @@ Dana and Adam effectively share their inventory they collect on their quest (and
 own unique magical skills so they each command their own scroll of spells.
 
 ### Additional Notes
-At fist Dana will find Constellation Space very familiar, but all is not the same after 30 years.
+At first Dana will find Constellation Space very familiar, but all is not the same after 30 years.
 Standardization and internal politics amongst the Goblins and Gargoyles (who use gold, in particular, for purposes beyond its
 typical uses) mean that Amarant has placed at least two (2) gold bells and a solid gold coin in 
 almost every room.
