@@ -1,5 +1,5 @@
 Debug mode is very helpful during development and gives the developer control over a number of settings that aide in game code development.
-Activate debug mode by typing the letters "DEBUG" during the pause menu.
+Activate debug mode by typing the letters "DEBUG" during the pause menu or use the "/d" command line argument.
 
 ## Debug HUD
 Once Debug Mode is active,  the following items will appear in the game's HUD:
@@ -81,3 +81,9 @@ Additionally,  the selected collision view object (which can be selected by usin
 | Object Center | Gray |
 
 **Game Dev Variables** refer to four general purpose integer variables (`Game.DevA` through `Game.DevD`) that can be used during development of the game code to tweak parameters in real time without recompiling and restarting the game.    If `Y` is pressed, the contents of the variables is saved to `dev.json` and if this file exists at startup,  the contents of the variables are automatically loaded from this file.  If the file is not present,  the variables all default to zero.
+
+## Auto-Start
+You can enable auto-start using the `/d` command line argument.  Instead of
+starting at the title screen, the game will load a no-save game in Plus mode
+on room 1 and skip the intro and title sequences.  You can negate the effect of
+auto-start by holding the left shift key.

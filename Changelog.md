@@ -1,3 +1,7 @@
+## **BETA 0.9** (1/21/21)
+* Moved the Options.AutoStart boolean to a command line argument (/s)
+* Added command line argument '/d' to force debug mode on 
+
 ## **BETA 0.8** (1/20/21)
 * Implemented Dana's apprentice Adam,  press the Magic button during the title screen in Plus mode to toggle characters
 * Implemented per-room property (Character) to give the ability to force Dana or Adam for a given room
