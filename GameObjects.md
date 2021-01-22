@@ -216,9 +216,11 @@ either turn into a reward or disappear (if the object destroyed doesn't yield a 
 such as a fairy or enemy fireball).
 
 ### Reward
-![](cells/108.png) This object is used when the game spawns a collectable item outside the
+![](cells/108.png) This object is used when the game spawns a collectible item outside the
 cell grid, including rewards spawned from killing enemies with fireballs or
 medicine jars, as well as keys dropped by enemies killed other ways.
+
+
 
 Reward items disappear after a short delay unless they're a key.
 

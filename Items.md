@@ -30,6 +30,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
 
 
+
 ## **Core Gameplay Elements**
 | Item | Cell ID | Name | Description | Notes
 |--|--|--|--|--|
