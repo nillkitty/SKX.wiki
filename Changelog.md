@@ -1,6 +1,32 @@
+## **BETA 0.10** (1/25/21)
+* Fixed bug where Classic mode Game Over cheat returned to room "29" (41) instead of room "41" (0x41).
+* Fixed bug in breaking a cracked block
+
+
 ## **BETA 0.9** (1/21/21)
 * Moved the Options.AutoStart boolean to a command line argument (/s)
 * Added command line argument '/d' to force debug mode on 
+* Debug mode no longer hard-coded on
+* Demo mode no longer plays level music
+* Increased Goblin's hitbox slightly as fireballs on ceilings were not colliding as they should
+* Plus mode: Adam and Dana no longer share lives
+* Plus mode: Adam and Dana's lives both appear on title screen
+* Plus mode: Press Fireball button to exchange lives on title screen
+* Added sound effect to moving the menu cursor
+* Removed the "hybrid fireball jar" and "time and money" items
+* Added the Snowball Jar and Super Snowball jar.  Snowballs are like
+fireballs but can cling to frozen blocks and also will reveal any hidden
+items they fly past.
+* Adam can crack and possibly destroy blocks directly below him by holding the **Crouch** button while hitting the ground.
+* Added the Green and Dark Blue Burns enemies.  Dana is immune to the Green Burns, and Adam is immune to the Dark Blue Burns.  These can be used to create character-specific areas.
+* Fixed a bug in which Room 36 was missing from the Plus story.
+* Wrote a batch script to (re-)generate and slice the tile art for the wiki automatically from the internal atlas
+* Dana and Adam's starting position is now stored separately
+* Dana and Adam's starting direction is now stored/editable
+* Added Ash blocks, black blocks that Dana can break,  which also break all adjacent ash blocks at the same time
+* Fixed a bug where some doors would be open even before Dana opened them in the intro sequence
+* The game session now tracks DoorsOpened throughout the entire game, in case the player returns to a room
+* Fixed bug where Esc was not canceling editor help/inventory screen
 
 ## **BETA 0.8** (1/20/21)
 * Implemented Dana's apprentice Adam,  press the Magic button during the title screen in Plus mode to toggle characters

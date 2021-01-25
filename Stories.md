@@ -7,6 +7,8 @@ The original story; the 52 original levels with all of the original gameplay log
 ### [Classic+](Plus)
 A massive expansion of the original story;  256 levels with new items and new enemies, incorporating the original 52 levels with updates, added secrets, and interesting new gameplay mechanics.
 
+See [differences between Classic and Plus](Comparison)
+
 ### Test
 The **Test** story is accessible from debug mode and is used as an area to save test rooms without interfering with the included stories.
 

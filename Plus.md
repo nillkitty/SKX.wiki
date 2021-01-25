@@ -23,6 +23,15 @@ identify the location of the items he's seeking.  To minimize the risk to the fu
 fairy kingdom if they both become entrapped,  Dana and Adam have agreed not to enter an
 unexplored room together.  
 
+### You're Not Alone
+Even though each room is tackled by only one wizard at a time,  Dana isn't alone in his quest
+and you can switch between Dana and Adam before a room begins by pressing the **Magic** button 
+on the room's title screen.
+
+You can also gift a life to the other wizard by pressing the **Fire** button at the title screen.
+Only when both wizards run out of lives is the "game over".
+
+
 ### Your Quest
 The full, prioritized list of what you've been sent into constellation space to retrieve is as
 follows:
@@ -42,13 +51,6 @@ Other items of interest which may be required to complete your quest are:
 | ![6B](cells/6B.png) | Shrines are found in each quartet of rooms and unlock hidden rooms full of useful items.
 | ![13B](cells/13B.png) | Seals are found in some rooms which unlock entire sections of constellation space.
 
-### You're Not Alone
-Even though each room is tackled by only one wizard at a time,  Dana isn't alone in his quest
-and you can switch between Dana and Adam before a room begins by pressing the **Magic** button 
-on the room's title screen.
-
-Dana and Adam effectively share their inventory they collect on their quest (and thus their score and number of extra lives) but have their
-own unique magical skills so they each command their own scroll of spells.
 
 ### Additional Notes
 At first Dana will find Constellation Space very familiar, but all is not the same after 30 years.

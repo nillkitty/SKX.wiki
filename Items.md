@@ -24,7 +24,8 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![62](cells/62.png) | `62` | Concrete Trim C | Behaves just like a concrete block, used for room borders | `Solid`
 | ![63](cells/63.png) | `63` | Concrete Trim D | Behaves just like a concrete block, used for room borders | `Solid`
 | ![D6](cells/D6.png) | `D6` | Ice | Frozen solid from a collision perspective, but Dana can thaw it using fire | `Solid` `Frozen`
-| ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
+| ![76](cells/76.png) | `76` | | Ash | Breakable block very fragile | `Solid` 
+| ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid` `Cascade`
 | ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
@@ -75,10 +76,11 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 ## **Power Ups**
 | Item | Cell ID  | Points | Name | Other Behavior |
 |--|--|--|--|--|
-| ![16](cells/16.png) | `16` |  | Jar of Manda | Adds a normal fireball to Dana's spell scroll
-| ![0F](cells/0F.png) | `F` |  | Jar of Magdora | Adds a super fireball to Dana's spell scroll
-| ![70](cells/70.png) | `70` | | Jar of Maldrona | Adds a Maronna spell (red jar-see below) to Dana's spell scroll
-| ![74](cells/74.png) | `74` | | Jar of Hybrid | Adds both a normal and super fireball to Dana's spell scroll
+| ![16](cells/16.png) | `16` |  | Jar of Manda | Adds a normal fireball to the player's spell scroll
+| ![0F](cells/0F.png) | `F` |  | Jar of Magdora | Adds a super fireball to the player's spell scroll
+| ![70](cells/70.png) | `70` | | Jar of Maldrona | Adds an explosive fireball to the player's spell scroll
+| ![74](cells/74.png) | `74` | 50,000 | Jar of Chione | Adds a frozen fireball to the player's spell scroll
+| ![75](cells/75.png) | `75` | 10,000 | Jar of Helkaraxe | Adds a frozen super fireball to the player's spell scroll
 | ![111](cells/111.png) | `111` | | Upgrade Potion | Converts the first regular fireball on Dana's scroll to a super fireball
 | ![08](cells/08.png) | `8` | 100 | Blue Loot Block | Use block magic to cycle between loot block (100 pts), Gold Crystal of Rad, Jar of Manda (fireball), and Gold
 | ![09](cells/09.png) | `9` | 2,000 |Gold Loot Block | Use block magic to cycle between loot block (2000 pts), Jar of Magdora (super fireball), Bell, and Scroll
@@ -109,8 +111,6 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![73](cells/73.png) | `73` | | Medicine of Sepulveda | Destroys enemies of classes 0 through 2
 | ![72](cells/72.png) | `72` | | Medicine of Bertrand | Destroys enemies of classes 0 through 3 (all enemies)
 | ![CF](cells/CF.png) | `CF` | | Medicine of Mr. Walkin | Thaws all frozen and iced blocks
-| ![75](cells/75.png) | `75` | | Time and Money | Combination full jar Edlem and Gold
-| ![76](cells/76.png) | `76` | | Combo Unit | Combination Scroll and Crystal of Rad
 
 
 ## **The Secrets of Constellation Space**

@@ -89,6 +89,10 @@ Object mode is used to edit the initial placement of objects in the level (where
 |  | Left Click | Select an object
 |  | Left Drag | Move an object
 |  | Right Click | Deletes an object (if clicked on an object) or creates a new object (if clicked in empty space)
+|  | Ctrl+Left Click | Set Dana's starting position 
+|  | Shift+Left Click | Set Adam's starting position (add ctrl for both chars)
+|  | Ctrl+Middle Click | Toggle Dana's direction
+|  | Shift+Middle Click | Toggle Adam's direction  (add ctrl for both chars)
 | Space | Middle Click | Toggles or cycles through the object's **direction**.  Some objects only have Left/Right directions,  others have Up/Down/Left/Right as valid directions.
 | '/" | Mouse Wheel | Change the selected object's object **type**
 | 1/2/3/4 | | Change the selected object's **speed** to 1, 2, 3 4
