@@ -218,6 +218,7 @@ Controls used in Magic mode:
 | z/Z | | Adjust requirement count
 
 Controls for action **Change Cell**:
+
 | Key | Mouse | Action |
 |--|--|--|
 |  | Ctrl+Left Click | Set target cell location
@@ -225,11 +226,13 @@ Controls for action **Change Cell**:
 | A | | Toggle "animate" flag
 
 Controls for action **Spawn Object**:
+
 | Key | Mouse | Action |
 |--|--|--|
 |  | Ctrl+Left Click | Set target spawn point
 
 Controls for action **Random Cell**:
+
 | Key | Mouse | Action |
 |--|--|--|
 |  | Ctrl+Left Click | Set target cell location

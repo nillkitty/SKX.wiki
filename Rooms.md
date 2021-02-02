@@ -94,4 +94,6 @@ Determines which dynamic audio effect is in use in the room.
 | ID | Name | Special Sauce
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 | 0 | None | LF0=Life, LP1=Life\*2-1, LF1=Life\*-1.5
-| 1 | Special Room | F0=dana.x, F1=dana.y, F2=0.75, LF0=Life\*-1, LF1=Life\*-1.5, LP1=Life\*2-1, LF2=Life\*-1.5
+| 1 | Special Room A | F0=dana.x, F1=dana.y, F2=0.75, LF0=Life\*-1, LF1=Life\*-1.5, LP1=Life\*2-1, LF2=Life\*-1.5
+| 2 | Special Room B | 
+| 3 | Special Room C | 

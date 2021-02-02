@@ -1,7 +1,26 @@
+## **BETA 0.11** (2/1/21)
+* Fixed bug in which Audio Effect was sticking because ResetMix and UpdateVolume were not getting called during music changes
+* Fixed bug where volume would change abruptly when using location-tracked dynamic audio and Dana jumped off the top of the screen
+* Added GameObject.EffectivePosition -- it's the object's position but stops updating 32 pixels away from any edge of the room
+* Added 3 more dynamic audio effects
+* Fixed bug in `MultiTrack.ResetMix` not chaining to `Next`
+* Spell upgrade (perfume bottle) now works on snowballs as well
+* Fixed bug when Adam ground-pounded ash blocks
+* Improved animation when ash blocks are broken
+* Added "Reverse Sparkies" spell type
+* Fixed bug in some enemies caused by an error in collision code that only manifested when an enemy was spawned with a Direction of `None`.  
+* Objects spawned with a Direction of `None` are now set to a `Right`.
+* Added proper 10 frame state hold when Dana hits his head
+* Dana can slowly break frozen blocks by hand by using magic on them rapidly.  This is the counter-part to Adam's ability to stomp through the floor below him.
+* Added level select cheat code and fixed cursor bug in level select
+* Fixed coloring of two sparkle effect tiles
+* Added missing crouch-walking animation for Dana and Adam
+* Cleaned up a lot of Dana's controls, collision, and rendering code
+
 ## **BETA 0.10** (1/25/21)
 * Fixed bug where Classic mode Game Over cheat returned to room "29" (41) instead of room "41" (0x41).
 * Fixed bug in breaking a cracked block
-
+* Fixed bug introduced in 0.9 where help text did not scroll with mouse wheel
 
 ## **BETA 0.9** (1/21/21)
 * Moved the Options.AutoStart boolean to a command line argument (/s)
