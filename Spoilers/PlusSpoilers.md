@@ -1,5 +1,7 @@
 # Plus Mode Spoilers
 
+See the ordered index of which room core gameplay items are in [here](Rooms).
+
 ## Shrines
 Shrine | Name | Room | Location | Unlocks
 |--|--|--|
