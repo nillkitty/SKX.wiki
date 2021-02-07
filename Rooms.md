@@ -1,99 +1,344 @@
-In SKX, rooms are the fundamental unit of game design, 
-each room being a "level" in the game.
+# Classic Mode
 
-#### Room Lookup
-The data for a given room is loaded based on the room number, and the story the player is currently playing.
+<style>
+   .roomtable td {
+      vertical-align: top;
+      width: 80px;
+      pading: 0;
+      margin: 0;
+    }
+    .roomtable td img {
+        width: 24px;
+    }
+    .rn { 
+        margin: 0;
+        padding-left: 5px;
+        font-weight: bold; 
+        display: block; 
+        border-radius: 16px
+    }
+    exit { 
+        font-weight: bold; 
+        font-size: smaller;
+        margin: 1px;
+        padding: 1px 2px 1px 2px;
+        background-color: black;
+        color: white;
+        border: 1px solid black;
+        border-radius: 16px;
+        font-style: italic;
+    }
+    .c0 .rn { background-color: rgb(86,29,0); color: white; }
+    .c1 .rn { background-color: rgb(0,128,136); color: white; }
+    .c2 .rn { background-color: rgb(149,31,169); color: white; }
+    .c3 .rn { background-color: rgb(0,68,0); color: white; }
+    .c4 .rn { background-color: rgb(116,116,116); color: white; }
 
-When the game loads the data for a room the work directory 
-is checked for the presence of a file named `room_xxs.json` where
-`xx` is the hexadecimal room number and the `s` is the story ID (e.g. `c`, `p`, ...)
+   .c5 .rn { background-color: rgb(0,46,85); color: white; }
+   .c6 .rn { background-color: rgb(106,6,200); color: white; }
+   .c7 .rn { background-color: rgb(186,18,125); color: white; }
+   .c8 .rn { background-color: rgb(46,14,76); color: white; }
+   .c9 .rn { background-color: rgb(116,116,116); color: white; }
+   .c10 .rn { background-color: rgb(116,116,116); color: white; }
+   .c11 .rn { background-color: rgb(116,116,116); color: white; }
+   .c12 .rn { background-color: rgb(116,116,116); color: white; }
+   .c13 .rn { background-color: rgb(116,116,116); color: white; }
+   .c14 .rn { background-color: rgb(116,116,116); color: white; }
+   .c15 .rn { background-color: rgb(15,48,51); color: white; }
+   .c16 .rn { background-color: rgb(116,116,116); color: white; }
+   .c17 .rn { background-color: rgb(116,116,116); color: white; }
+   .c18 .rn { background-color: rgb(116,116,116); color: white; }
+   .c19 .rn { background-color: rgb(116,116,116); color: white; }
+   .c20 .rn { background-color: rgb(116,116,116); color: white; }
+   .c21 .rn { background-color: rgb(116,116,116); color: white; }
+   .c22 .rn { background-color: rgb(116,116,116); color: white; }
+   .c23 .rn { background-color: rgb(116,116,116); color: white; }
+   .c24 .rn { background-color: rgb(116,116,116); color: white; }
+   .c25 .rn { background-color: rgb(116,116,116); color: white; }
+   .c26 .rn { background-color: rgb(116,116,116); color: white; }
+   .c27 .rn { background-color: rgb(116,116,116); color: white; }
 
-If this file is found, it is used,  otherwise the internal [Bundle](Bundle) is
-checked for the room.  If the room is not found (which does not occur during normal gameplay), the engine
-will load a blank room (of the default size with a blank layout).
 
-#### Dimensions
-A standard SKX room is 17x14 cells, with the leftmost and rightmost columns being used for 
-the solid bounding blocks, the top row being used for a solid ceiling (usually hidden behind the HUD),
-and the bottom row also solid blocks.
+</style>
+<table class="roomtable">
+    <tr>
+        <td class="c0"><span class="rn">1</span></td>
+        <td class="c0"><span class="rn">2</span></td>
+        <td class="c0"><span class="rn">3</span></td>
+        <td class="c0"><span class="rn">4</span> <img src="cells/2c.png" /></td>
+        <td class="c1"><span class="rn">5</span></td>
+        <td class="c1"><span class="rn">6</span></td>
+        <td class="c1"><span class="rn">7</span> <img src="cells/26.png" /></td>
+        <td class="c1"><span class="rn">8</span> <img src="cells/2d.png" /></td>
+    </tr>
+    <tr>
+        <td class="c2"><span class="rn">9</span><img src="cells/1c.png" /></td>
+        <td class="c2"><span class="rn">10</span></td>
+        <td class="c2"><span class="rn">11</span></td>
+        <td class="c2"><span class="rn">12</span> <img src="cells/2e.png" /></td>
+        <td class="c3"><span class="rn">13</span> <img src="cells/1c.png" /></td>
+        <td class="c3"><span class="rn">14</span></td>
+        <td class="c3"><span class="rn">15</span> <img src="cells/26.png" /></td>
+        <td class="c3"><span class="rn">16</span> <img src="cells/2f.png" /></td>
+    </tr>
+    <tr>
+        <td class="c1"><span class="rn">17</span> <img src="cells/1c.png" /><img src="cells/e5.png" /></td>
+        <td class="c1"><span class="rn">18</span></td>
+        <td class="c1"><span class="rn">19</span> <img src="cells/1c.png" /></td>
+        <td class="c1"><span class="rn">20</span> <img src="cells/68.png" /><exit>52</exit></td>
+        <td class="c0"><span class="rn">21</span> <img src="cells/1c.png" /></td>
+        <td class="c0"><span class="rn">22</span></td>
+        <td class="c0"><span class="rn">23</span> <img src="cells/26.png" /></td>
+        <td class="c0"><span class="rn">24</span> <img src="cells/69.png" /></td>
+    </tr>
+    <tr>
+        <td class="c2"><span class="rn">25</span></td>
+        <td class="c2"><span class="rn">26</span></td>
+        <td class="c2"><span class="rn">27</span></td>
+        <td class="c2"><span class="rn">28</span> <img src="cells/6a.png" /></td>
+        <td class="c0"><span class="rn">29</span> <img src="cells/1c.png" /></td>
+        <td class="c0"><span class="rn">30</span></td>
+        <td class="c0"><span class="rn">31</span> <img src="cells/26.png" /></td>
+        <td class="c0"><span class="rn">32</span> <img src="cells/6b.png" /></td>
+    </tr>
+    <tr>
+        <td class="c3"><span class="rn">33</span></td>
+        <td class="c3"><span class="rn">34</span></td>
+        <td class="c3"><span class="rn">35</span></td>
+        <td class="c3"><span class="rn">36</span> <img src="cells/6c.png" /></td>
+        <td class="c1"><span class="rn">37</span></td>
+        <td class="c1"><span class="rn">38</span></td>
+        <td class="c1"><span class="rn">39</span> <img src="cells/26.png" /><img src="cells/e5.png" /></td>
+        <td class="c1"><span class="rn">40</span> <img src="cells/6d.png" /></td>
+    </tr>
+    <tr>
+        <td class="c0"><span class="rn">41</span></td>
+        <td class="c0"><span class="rn">42</span></td>
+        <td class="c0"><span class="rn">43</span></td>
+        <td class="c0"><span class="rn">44</span> <img src="cells/6e.png" /><exit>53</exit></td>
+        <td class="c2"><span class="rn">45</span></td>
+        <td class="c2"><span class="rn">46</span> <img src="cells/1c.png" /></td>
+        <td class="c2"><span class="rn">47</span> <img src="cells/1c.png" /></td>
+        <td class="c2"><span class="rn">48</span> <img src="cells/6f.png" /></td>
+    </tr>
+    <tr>
+        <td class="c4"><span class="rn">49</span> <img src="cells/ee.png" /></td>
+        <td class="c4"><span class="rn">50</span> <img src="cells/121.png" /></td>
+        <td class="c4"><span class="rn">51</span> BONUS</td>
+        <td class="c4"><span class="rn">52</span> <img src="cells/2b.png" /></td>
+        <td class="c4"><span class="rn">53</span> <img src="cells/2a.png" /></td>
+    </tr>
 
-Custom dimensions can be used, however rooms other than 17x14 will need to define their own borders;  standard size rooms can also define their own borders by turning the `UseDefaultBorders` property off.   If `UseDefaultBorders` is true, and the room is `17x14`, then the first and last rows and columns are automatically replaced by the engine.
 
-**Warning**:  Large room support is provided for specific scenarios and story arc progression.  SKX always renders the entire room to a buffer internally regardless of size and/or Dana's position, so the theoretical size of rooms is limited by the ability for the game to create this off-screen buffer.  It is not recommended to create areas larger than `40x40` as a single room.
+</table>
 
-#### Wrapping
-By default, game objects (including Dana) will wrap around to the other side automatically if they leave the valid dimensions of the room.
+# Plus Mode
 
-Exceptions are some classes of enemies which will disappear off bottom of the level without wrapping, and enemy projectiles which do not wrap.
-
-Unlike the NES version (which indexed into arbitrary data),  out-of-bounds accesses to the cell grid (e.g. Dana trying to create a block off the side of the level) are wrapped appropriately. 
-
-#### Background
-The **background** is a tilemap used to construct the background visual layer of the level.   It holes one `Tile` per cell,  up to the cell dimensions of the world/room.
-
-#### Super Foreground
-Similar to the background, the **super foreground** is a tilemap that, if present, is used to construct the super foreground
-layer which appears in front of all objects and terrain.  The super foreground is optional for a layout.
-
-#### Cell Grid
-The **cell grid** (aka foreground) of the room contains an array of `Cell` values the correspond to the world-size grid of blocks in the level.
-`Cell.Empty` is empty space, with other values being terrain (blocks), items, keys, doors, decorations, and other items that
-are placed in the cell grid.   
-
-Each cell in the grid has two components that are ORed together:
-* **Contents** (low word) -- Either `Empty` or the contents of the space
-* **Modifier** (high word) -- `Normal`, `Covered`, `Cracked`, `Hidden`, xor `Frozen`
-
-![Cell.Frozen](cells/D6.png) + ![Cell.MightyCoin](cells/21.png) = ![Cell.Frozen | Cell.MightyCoin](cells/froz.png)
-
-One peculiarity worth noting, which is a hold over from the original NES logic,
-is that breakable (dirt) blocks with nothing inside are use `Cell.Dirt` as their 
-value (with no modifier), rather than, for example `Cell.Covered | Cell.Empty`.
-Likewise an empty frozen block is usually stored as `Cell.FrozenBlock` and not `Cell.Frozen | Cell.Empty`.
-
-There are also certain conditions under which specific items will be removed from the cell grid
-automatically upon a room loading:
-1. Items flagged as `FirstTry` (see [reference](Items)) are only present during Dana's first attempt at the level.  On subsequent attempts (after a death), the items are removed.
-2. Keys that Dana already holds in his inventory will not be placed
-3. `Persistent` items (such as Seals) that Dana has already collected will not be placed
-4. Doors that Dana already has opened will be opened as part of the level start sequence.
-5. Spells may execute immediately upon level load which modify the layout before it is visible to the player.
-
-#### Other Properties
-##### Room Number
-Every room has a hexadecimal room number unique to the story it is a part of.  In most rooms the room number is well-known and visible on the title card, however some bonus, hidden, and finale rooms instead use room names which are shown instead.
-
-By default new game sessions begin on room 1.  The next room loaded is determined by the various "Next Room" properties of the current room.
-
-##### Room Name
-If a room name is provided, it is used instead of the room number.  If the room name is omitted, `ROOM xxx` is used as the room name, where `xxx` is the room's number in hexadecimal format.
-
-##### Shrine
-As in the original NES game, each room is part of a "Shrine" which is displayed on the title screen and in load game menus.  The shrine is stored as an integer from `0` to `0x25`.  The Classic story uses shrine `0x3D` (Solomon) for any value over `0xA` (Pieces), while other story types can use any shrine ID.
-
-##### Next Room Normal Exit
-Defines the room number Dana travels to when he exits the room normally.
-
-##### Next Room Secret Exit
-Defines the room number Dana travels to when he exits the room using a secret exit (see [Doors](Doors)).
-
-##### Next Room Gold Wing Exit
-Defines the room number Dana travels to when he exits the room using a gold wing (see [Doors](Doors)).
-
-##### Music
-Determines which song is used for the room.
-
-| ID | Song |
-|--|--|
-| 0 | Normal level
-| 1 | Hidden level
-
-##### Audio Effect
-Determines which dynamic audio effect is in use in the room.
-
-| ID | Name | Special Sauce
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-| 0 | None | LF0=Life, LP1=Life\*2-1, LF1=Life\*-1.5
-| 1 | Special Room A | F0=dana.x, F1=dana.y, F2=0.75, LF0=Life\*-1, LF1=Life\*-1.5, LP1=Life\*2-1, LF2=Life\*-1.5
-| 2 | Special Room B | 
-| 3 | Special Room C | 
+<table class="roomtable">
+    <tr>
+        <td class="c0"><span class="rn">0</span> BONUS</td>
+        <td class="c0"><span class="rn">1</span></td>
+        <td class="c0"><span class="rn">2</span></td>
+        <td class="c0"><span class="rn">3</span> <exit>201</exit></td>
+        <td class="c1"><span class="rn">4</span> <img src="cells/2c.png" /></td>
+        <td class="c1"><span class="rn">5</span> <img src="cells/12f.png" /></td>
+        <td class="c1"><span class="rn">6</span></td>
+        <td class="c1"><span class="rn">7</span> <img src="cells/26.png" /></td>
+        <td class="c2"><span class="rn">8</span> <img src="cells/2d.png" /></td>
+        <td class="c2"><span class="rn">9</span> <img src="cells/1c.png" /></td>
+    </tr>
+    <tr>
+        <td class="c5"><span class="rn">A</span></td>
+        <td class="c5"><span class="rn">B</span></td>
+        <td class="c5"><span class="rn">C</span></td>
+        <td class="c5"><span class="rn">D</span> <img src="cells/1c.png" /></td>
+        <td class="c5"><span class="rn">E</span></td>
+        <td class="c5"><span class="rn">F</span></td>
+    </tr>
+    <tr>
+        <td class="c2"><span class="rn">10</span></td>
+        <td class="c2"><span class="rn">11</span></td>
+        <td class="c3"><span class="rn">12</span> <img src="cells/2e.png" /></td>
+        <td class="c3"><span class="rn">13</span> <img src="cells/1c.png" /></td>
+        <td class="c3"><span class="rn">14</span></td>
+        <td class="c3"><span class="rn">15</span> <img src="cells/26.png" /></td>
+        <td class="c1"><span class="rn">16</span> <img src="cells/2f.png" /></td>
+        <td class="c1"><span class="rn">17</span> <img src="cells/1c.png" /><img src="cells/e5.png" /><img src="cells/130.png" /></td>
+        <td class="c1"><span class="rn">18</span></td>
+        <td class="c1"><span class="rn">19</span> <img src="cells/1c.png" /></td>
+    </tr>
+    <tr>
+        <td class="c6"><span class="rn">1A</span></td>
+        <td class="c6"><span class="rn">1B</span></td>
+        <td class="c6"><span class="rn">1C</span></td>
+        <td class="c6"><span class="rn">1D</span></td>
+        <td class="c6"><span class="rn">1E</span></td>
+        <td class="c6"><span class="rn">1F</span> <img src="cells/2c.png" /></td>
+    </tr>
+    <tr>
+        <td class="c1"><span class="rn">20</span> <img src="cells/68.png" /><exit>52</exit></td>
+        <td class="c0"><span class="rn">21</span> <img src="cells/1c.png" /></td>
+        <td class="c0"><span class="rn">22</span> <img src="cells/144.png" /></td>
+        <td class="c0"><span class="rn">23</span> <img src="cells/26.png" /><exit>207</exit></td>
+        <td class="c0"><span class="rn">24</span> <img src="cells/144.png" /><img src="cells/69.png" /><img src="cells/131.png" /></td>
+        <td class="c2"><span class="rn">25</span></td>
+        <td class="c2"><span class="rn">26</span></td>
+        <td class="c2"><span class="rn">27</span></td>
+        <td class="c2"><span class="rn">28</span> <img src="cells/6a.png" /></td>
+        <td class="c0"><span class="rn">29</span> <img src="cells/1c.png" /></td>
+    </tr>
+     <tr>
+        <td class="c7"><span class="rn">2A</span></td>
+        <td class="c7"><span class="rn">2B</span></td>
+        <td class="c7"><span class="rn">2C</span></td>
+        <td class="c7"><span class="rn">2D</span></td>
+        <td class="c7"><span class="rn">2E</span></td>
+        <td class="c7"><span class="rn">2F</span><exit>2F</exit></td>
+    </tr>
+    <tr>
+        <td class="c0"><span class="rn">30</span></td>
+        <td class="c0"><span class="rn">31</span> <img src="cells/26.png" /></td>
+        <td class="c0"><span class="rn">32</span> <img src="cells/6b.png" /></td>
+        <td class="c3"><span class="rn">33</span></td>
+        <td class="c3"><span class="rn">34</span></td>
+        <td class="c3"><span class="rn">35</span></td>
+        <td class="c3"><span class="rn">36</span> <img src="cells/6c.png" /></td>
+        <td class="c1"><span class="rn">37</span> <img src="cells/132.png" /></td>
+        <td class="c1"><span class="rn">38</span></td>
+        <td class="c1"><span class="rn">39</span> <img src="cells/26.png" /><img src="cells/e5.png" /></td>
+    </tr>
+    <tr>
+        <td class="c8"><span class="rn">3A</span> <img src="cells/1c.png" /></td>
+        <td class="c8"><span class="rn">3B</span> <img src="cells/144.png" /></td>
+        <td class="c8"><span class="rn">3C</span></td>
+        <td class="c8"><span class="rn">3D</span></td>
+        <td class="c8"><span class="rn">3E</span></td>
+        <td class="c8"><span class="rn">3F</span></td>
+    </tr>
+    <tr>
+        <td class="c1"><span class="rn">40</span> <img src="cells/6d.png" /></td>
+        <td class="c0"><span class="rn">41</span></td>
+        <td class="c0"><span class="rn">42</span></td>
+        <td class="c0"><span class="rn">43</span> <img src="cells/144.png" /></td>
+        <td class="c0"><span class="rn">44</span> <img src="cells/6e.png" /><exit>53</exit></td>
+        <td class="c2"><span class="rn">45</span> <img src="cells/133.png" /><exit>45</exit></td>
+        <td class="c2"><span class="rn">46</span> <img src="cells/1c.png" /></td>
+        <td class="c2"><span class="rn">47</span> <img src="cells/26.png" /><img src="cells/1c.png" /></td>
+        <td class="c2"><span class="rn">48</span> <img src="cells/6f.png" /></td>
+        <td class="c4"><span class="rn">49</span> <img src="cells/1c.png" /></td>
+    </tr>
+    <tr>
+        <td class="c9"><span class="rn">4A</span></td>
+        <td class="c9"><span class="rn">4B</span></td>
+        <td class="c9"><span class="rn">4C</span></td>
+        <td class="c9"><span class="rn">4D</span></td>
+        <td class="c9"><span class="rn">4E</span> <img src="cells/1c.png" /></td>
+        <td class="c9"><span class="rn">4F</span></td>
+    </tr>
+    <tr>
+        <td class="c15"><span class="rn">50</span></td>
+        <td class="c15"><span class="rn">51</span></td>
+        <td class="c15"><span class="rn">52</span> <img src="cells/124.png" /></td>
+        <td class="c16"><span class="rn">53</span></td>
+        <td class="c16"><span class="rn">54</span></td>
+        <td class="c16"><span class="rn">55</span> <img src="cells/26.png" /></td>
+        <td class="c16"><span class="rn">56</span> <img src="cells/125.png" /></td>
+        <td class="c17"><span class="rn">57</span> <img src="cells/136.png" /></td>
+        <td class="c17"><span class="rn">58</span> <img src="cells/1c.png" /></td>
+        <td class="c17"><span class="rn">59</span></td>
+    </tr>
+    <tr>
+        <td class="c10"><span class="rn">5A</span></td>
+        <td class="c10"><span class="rn">5B</span></td>
+        <td class="c10"><span class="rn">5C</span></td>
+        <td class="c10"><span class="rn">5D</span></td>
+        <td class="c10"><span class="rn">5E</span></td>
+        <td class="c10"><span class="rn">5F</span></td>
+    </tr>
+    <tr>
+        <td class="c17"><span class="rn">60</span> <img src="cells/126.png" /></td>
+        <td class="c18"><span class="rn">61</span></td>
+        <td class="c18"><span class="rn">62</span> <img src="cells/1c.png" /></td>
+        <td class="c18"><span class="rn">63</span> <img src="cells/26.png" /></td>
+        <td class="c18"><span class="rn">64</span> <img src="cells/127.png" /></td>
+        <td class="c19"><span class="rn">65</span></td>
+        <td class="c19"><span class="rn">66</span> <img src="cells/13b.png" /></td>
+        <td class="c19"><span class="rn">67</span></td>
+        <td class="c19"><span class="rn">68</span> <img src="cells/128.png" /></td>
+        <td class="c20"><span class="rn">69</span></td>
+    </tr>                    
+    <tr>                     
+        <td class="c11"><span class="rn">6A</span></td>
+        <td class="c11"><span class="rn">6B</span></td>
+        <td class="c11"><span class="rn">6C</span></td>
+        <td class="c11"><span class="rn">6D</span></td>
+        <td class="c11"><span class="rn">6E</span></td>
+        <td class="c11"><span class="rn">6F</span> <img src="cells/1c.png" /></td>
+    </tr>
+    <tr>
+        <td class="c20"><span class="rn">70</span></td>
+        <td class="c20"><span class="rn">71</span> <img src="cells/26.png" /></td>
+        <td class="c20"><span class="rn">72</span> <img src="cells/129.png" /></td>
+        <td class="c21"><span class="rn">73</span> <img src="cells/1c.png" /></td>
+        <td class="c21"><span class="rn">74</span></td>
+        <td class="c21"><span class="rn">75</span></td>
+        <td class="c21"><span class="rn">76</span> <img src="cells/12a.png" /></td>
+        <td class="c22"><span class="rn">77</span> <img src="cells/134.png" /></td>
+        <td class="c22"><span class="rn">78</span></td>
+        <td class="c22"><span class="rn">79</span><img src="cells/26.png" /></td>
+    </tr>                    
+    <tr>                     
+        <td class="c12"><span class="rn">7A</span> <img src="cells/1c.png" /></td>
+        <td class="c12"><span class="rn">7B</span></td>
+        <td class="c12"><span class="rn">7C</span></td>
+        <td class="c12"><span class="rn">7D</span></td>
+        <td class="c12"><span class="rn">7E</span></td>
+        <td class="c12"><span class="rn">7F</span></td>
+    </tr>
+    <tr>
+        <td class="c22"><span class="rn">80</span><img src="cells/12b.png" /></td>
+        <td class="c23"><span class="rn">81</span><img src="cells/1c.png" /></td>
+        <td class="c23"><span class="rn">82</span></td>
+        <td class="c23"><span class="rn">83</span></td>
+        <td class="c23"><span class="rn">84</span><img src="cells/12c.png" /></td>
+        <td class="c24"><span class="rn">85</span></td>
+        <td class="c24"><span class="rn">86</span></td>
+        <td class="c24"><span class="rn">87</span><img src="cells/26.png" /></td>
+        <td class="c24"><span class="rn">88</span><img src="cells/135.png" /><img src="cells/12d.png" /></td>
+        <td class="c25"><span class="rn">89</span></td>
+    </tr>                    
+    <tr>                     
+        <td class="c13"><span class="rn">8A</span></td>
+        <td class="c13"><span class="rn">8B</span></td>
+        <td class="c13"><span class="rn">8C</span></td>
+        <td class="c13"><span class="rn">8D</span></td>
+        <td class="c13"><span class="rn">8E</span></td>
+        <td class="c13"><span class="rn">8F</span></td>
+    </tr>
+ <tr>
+        <td class="c25"><span class="rn">90</span><img src="cells/1c.png" /></td>
+        <td class="c25"><span class="rn">91</span></td>
+        <td class="c25"><span class="rn">92</span><img src="cells/12e.png" /></td>
+        <td class="c26"><span class="rn">93</span></td>
+        <td class="c26"><span class="rn">94</span></td>
+        <td class="c26"><span class="rn">95</span></td>
+        <td class="c26"><span class="rn">96</span><img src="cells/15a.png" /></td>
+        <td class="c27"><span class="rn">97</span></td>
+        <td class="c27"><span class="rn">98</span></td>
+        <td class="c27"><span class="rn">99</span><img src="cells/15b.png" /></td>
+    </tr>                    
+    <tr>                     
+        <td class="c14"><span class="rn">9A</span></td>
+        <td class="c14"><span class="rn">9B</span></td>
+        <td class="c14"><span class="rn">9C</span></td>
+        <td class="c14"><span class="rn">9D</span><img src="cells/1c.png" /></td>
+        <td class="c14"><span class="rn">9E</span></td>
+        <td class="c14"><span class="rn">9F</span></td>
+    </tr>
+    <tr>
+        <td class="c27"><span class="rn">100</span><img src="cells/121.png" /><img src="cells/3d.png" /><img src="cells/1c.png" /></td>
+        <td class="c4"><span class="rn">204</span> <img src="cells/ee.png" /></td>
+        <td class="c4"><span class="rn">205</span> <img src="cells/2b.png" /></td>
+        <td class="c4"><span class="rn">206</span> <img src="cells/2a.png" /></td>
+    </tr>
+</table>

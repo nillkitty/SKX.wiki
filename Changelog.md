@@ -1,3 +1,12 @@
+## **BETA 0.12** (2/6/21)
+* Interrupting sounds are now stored a `Stack<Interruption>` fixing a bug
+in which music stopped if a sound interrupted another already-
+interrupting sound, for example Dana warping onto a key.
+* Fixed bug in which life counted down after a level but never actually added to the score.
+* Fixed bug that was causing life countdown after level to be interrupted mid-way
+* Added (normally unnoticeable) background rectangle to "Thank you Dana" text in the event pieces of the level's border are obscuring it (in a large room)
+
+
 ## **BETA 0.11** (2/1/21)
 * Fixed bug in which Audio Effect was sticking because ResetMix and UpdateVolume were not getting called during music changes
 * Fixed bug where volume would change abruptly when using location-tracked dynamic audio and Dana jumped off the top of the screen

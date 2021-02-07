@@ -6,6 +6,7 @@
 * [Stories](Stories) - Game modes
   * [Classic](Classic) - The Classic Adventure
   * [Classic+](Plus) - The Extended Adventure
+  * [Rooms](Rooms) - Index of all Rooms in the game
   * More coming later...
 
 #### Additional Information
@@ -18,7 +19,7 @@
 * [Level Select](LevelSelect)
 
 ##### Mechanics
-* ![01](cells/01.png) [Rooms and Layouts](Rooms) 
+* ![01](cells/01.png) [Levels and Layouts](Levels) 
 * ![05](cells/30.png) [Object Placement](ObjectPlacement)
 * ![03](cells/03.png) [Keys and Doors](Keys)
 * ![05](cells/05.png) [Spawns](Spawns)

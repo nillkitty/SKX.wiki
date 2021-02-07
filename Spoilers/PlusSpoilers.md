@@ -26,7 +26,8 @@ Shrine | Name | Room | Location | Unlocks
 | ![12C](../cells/12C.png) | Shrine of Pluto | Room 84 | TBA | TBA
 | ![12D](../cells/12D.png) | Shrine of Luna | Room 88 | TBA | TBA
 | ![12E](../cells/12E.png) | Shrine of Helios | Room 92 | TBA | TBA
-| ![3D](../cells/3D.png) | Shrine of Solomon | Room 96 | TBA | TBA
+| ![15A](../cells/15a.png) | Shrine of Sesquiquadrate | Room 96 | TBA | TBA
+| ![3D](../cells/3D.png) | Shrine of Solomon | Room 100 | TBA | TBA
 
 ## Seals
 Seal | Name | Room | Location | Unlocks
@@ -40,6 +41,7 @@ Seal | Name | Room | Location | Unlocks
 | ![13B](../cells/13B.png) | Seal of Sedna | TBA | TBA | Rooms 6A-6F
 | ![134](../cells/134.png) | Seal of Unity | TBA | TBA | Rooms 7A-7F
 | ![135](../cells/135.png) | Seal of Amtoudi | TBA | TBA | Rooms 8A-8F
+| ![15B](../cells/15b.png) | Seal of Cosmos  | TBA | TBA | Rooms 9A-9F
 
 ## Cartouches
 Cartouche | Name | Room | Location | Unlocks

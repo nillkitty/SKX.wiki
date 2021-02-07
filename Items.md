@@ -118,8 +118,8 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 |--|--|--|--|--|
 | ![121](cells/121.png) | `121` | Key of Solomon | Ends the game 
 | ![1C](cells/1C.png) | `1C` | Seal of Solomon | Story Element | `Inventory` `Persistent`
-| ![2A](cells/2A.png) | `2A` | Page of Space | Story element | `Inventory` `Persistent`
-| ![2B](cells/2B.png) | `2B` | Page of Time | Story element | `Inventory` `Persistent`
+| ![2B](cells/2B.png) | `2B` | Page of Space | Story element | `Inventory` `Persistent`
+| ![2A](cells/2A.png) | `2A` | Page of Time | Story element | `Inventory` `Persistent`
 | ![2C](cells/2C.png) | `2C` | Shrine of Aries | Story element | `Inventory` `Shrine`
 | ![2D](cells/2D.png) | `2D` | Shrine of Taurus | Story element | `Inventory` `Shrine`
 | ![2E](cells/2E.png) | `2E` | Shrine of Gemini | Story element | `Inventory` `Shrine`
