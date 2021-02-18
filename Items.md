@@ -11,6 +11,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 * `Inventory` - The item is added to Dana's global inventory when he collects it
 * `FirstTry` - The item only appears on Dana's first attempt at a room
 * `Persistent` - Once Dana collects the item, he has it.  It won't show up again even across game overs.
+* `Cascade` - Breaking a block of this type using magic cascades the spell to all adjacent blocks of the same type
 
 ## **Terrain**
 | Item | Cell ID | Name | Description | Notes
@@ -24,8 +25,8 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![62](cells/62.png) | `62` | Concrete Trim C | Behaves just like a concrete block, used for room borders | `Solid`
 | ![63](cells/63.png) | `63` | Concrete Trim D | Behaves just like a concrete block, used for room borders | `Solid`
 | ![D6](cells/D6.png) | `D6` | Frozen | Frozen solid from a collision perspective, but Dana/Adam can thaw it using fire, and Dana can thaw it using many rapid successive attempts at block magic on it | `Solid` `Frozen`
-| ![76](cells/76.png) | `76` | Ash | Breakable block very fragile | `Solid` 
-| ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid` `Cascade`
+| ![76](cells/76.png) | `76` | Ash | Breakable block very fragile | `Solid` `Cascade`
+| ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
 | ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
