@@ -41,12 +41,12 @@ The following controls work in all level editor modes:
 | Backspace | | Delete everything
 | , | | Toggle mouse coordinate display
 
-## **Level Mode**
+## **Layout Mode**
 Level mode is used to edit the grid cells that make up a room.   Each cell in the room can be empty or contain an item (cell type), and also has a modifier:
 * **Normal** - Used for empty space, regular tan and gray blocks, and items that are visible for Dana to grab
 * **Covered** - Used when an item is inside of a tan block.  If Dana breaks the block the item will become visible (Normal), unless Dana hits the block from below in which case the block will become Cracked.
 * **Cracked** - The item is inside of a cracked tan block.   Dana can usually hit the block again from below to completely break the block (unless the item is a "hard" item like a key, door, mirror, bat, etc.)
-* **Hideen** - The item is hidden and is treated as empty space unless Dana creates a block in this cell (in which case it turns into a Covered block,  and can then be broken to reveal the previously hidden item).
+* **Hidden** - The item is hidden and is treated as empty space unless Dana creates a block in this cell (in which case it turns into a Covered block,  and can then be broken to reveal the previously hidden item).
 * **Frozen** - The item is encased in ice and must be freed into its Normal state with fire.
 
 | Key | Mouse | Action |
@@ -59,8 +59,15 @@ Level mode is used to edit the grid cells that make up a room.   Each cell in th
 | ` (Tilde) | | Pulls open the cell picker
 | / | | Select dynamic audio effect
 | . | | Select music for level
-| N | | Edit room name (optional)
+| N | | Edit optional room name
 | P | | Toggle Dana/Adam character selection
+| m/M | | Change music selection
+| e/E | | Change music audio effect
+| x/X | | Increase/decrease level width
+| z/Z | | Increase/decrease level height
+| Ctrl+Shift+R | | Reset level size to 
+| Bksp | | Clear layout and all objects
+
 
 
 ## **Background Mode**
@@ -195,7 +202,8 @@ resize trigger areas.
 |  | Right Click | Sets rectangle bottom-right
 | '/" | Mouse Wheel | Select routine to edit
 | Space | Middle Click | Toggle between editing routine trigger and routine bounds
-| q | | Select initial camera mode
+| P | | Select initial camera mode
+| B | | Set default camera bounds to entire level size 
 | + | | Add new resize routine
 | - | | Delete selected resize routine
 
@@ -238,3 +246,21 @@ Controls for action **Random Cell**:
 |  | Ctrl+Left Click | Set target cell location
 |  | Ctrl+Right Click | "Pick up" (like a dropper tool) the type of a cell to add to the "random list"
 | - (minus) |  | Removes the last item from the "random list"
+
+
+## Making a large scale room
+
+In order to create a room larger than 17x14, follow these steps:
+
+1. In **Level Mode**, Use `X/Z` to increase or `Shift+X/Z` to decrease the layout size. 
+2. Press `F10` to unlock the camera.
+3. Press `F2` to turn off default level borders.
+4. Build out the borders you need (if any)
+5. Press `Ctrl+C` to enter **Camera Mode**
+6. If you want the entire level to be visible at first, press `B` to set the camera bounds to the level size and you're done (don't forget to save with `F3`).
+7. Otherwise, press + to create a dynamic resize definition
+8. Middle mouse click until you're in **Trigger** mode, and then draw a rectangle around where Dana starts (left click sets the top/left, right click sets the bottom/right).  
+9. Middle mouse click to go into **Bounds** mode, and then draw a rectangle to define the initial camera bounds (where the camera is allowed to go).  If you draw a rectangle smaller than the camera size it will attempt to adjust it for you.
+10. Repeat steps 7-8 to define other trigger areas (when the camera shifts) and the bounds that the camera should shift to.   Do not overlap trigger areas if possible for best results.
+11. If needed the initial camera position (where it starts before it pans to follow Dana) can be set with `P`.
+12. `F3` to save and `Shift+F11` to start the level from the title card.  Adjust, rinse, repeat.

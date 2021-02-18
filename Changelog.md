@@ -1,11 +1,25 @@
+## **BETA 0.13** (2/8/21)
+* Fixed issue with Cell Select palette in editor
+* Added `Layout.UseSFForBorders` which tells the game that parts of room's border are on the SFG layer and that it should render this as part of the title card/intro.
+* Moved some key bindings around in Layout and Camera Editor Modes
+* Moved reward types for GameObjects from a switch statement to a virtual property
+* Fixed bug where Room 21 led to Room 16
+* In Plus mode, star animations now sparkle colors when using a Golden Wing.  In the NES this was indicated using a slightly faster animation but the difference isn't as noticeable at full speed.
+
 ## **BETA 0.12** (2/6/21)
+* **Implemented CI/CD.  Newly checked-in code will automatically publish upon a successful build.**
 * Interrupting sounds are now stored a `Stack<Interruption>` fixing a bug
 in which music stopped if a sound interrupted another already-
 interrupting sound, for example Dana warping onto a key.
 * Fixed bug in which life counted down after a level but never actually added to the score.
 * Fixed bug that was causing life countdown after level to be interrupted mid-way
 * Added (normally unnoticeable) background rectangle to "Thank you Dana" text in the event pieces of the level's border are obscuring it (in a large room)
-
+* Added one additional shrine and one additional seal to scale Plus mode out to 100 standard rooms (with 100 being the final room)
+* Fixed bug where "Copy to Story" did not update the story property of the target layout
+* Added "no enemies remain" spell trigger
+* Fixed bug where level select music kept playing
+* Fixed a huge bug in wrapping detection code that was breaking wrapped EnemyFireballs 
+* 
 
 ## **BETA 0.11** (2/1/21)
 * Fixed bug in which Audio Effect was sticking because ResetMix and UpdateVolume were not getting called during music changes
