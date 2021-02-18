@@ -1,3 +1,4 @@
+
 ## **BETA 0.13** (2/8/21)
 * Fixed issue with Cell Select palette in editor
 * Added `Layout.UseSFForBorders` which tells the game that parts of room's border are on the SFG layer and that it should render this as part of the title card/intro.
