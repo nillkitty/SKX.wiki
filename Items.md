@@ -11,7 +11,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 * `Inventory` - The item is added to Dana's global inventory when he collects it
 * `FirstTry` - The item only appears on Dana's first attempt at a room
 * `Persistent` - Once Dana collects the item, he has it.  It won't show up again even across game overs.
-* `Cascade` - Breaking a block of this type using magic cascades the spell to all adjacent blocks of the same type
+* `Cascade` - Breaking a block of this type also applies to all adjacent blocks of the same type
 
 ## **Terrain**
 | Item | Cell ID | Name | Description | Notes
