@@ -25,7 +25,7 @@ Ctrl+Click anywhere in the level while debug mode is active to warp Dana to that
 The following additional key bindings will be active whenever the debug HUD is shown:
 
 | Key | Unmodified Action | Action with Shift | Action with Ctrl
-|--|--|--|
+|--|--|--|--|
 | F1 | Restart level | Restart game | Record Demo
 | F2 | Increase life |  | Stop Demo Record
 | F4 | Switch story |  | Play Demo
