@@ -7,6 +7,7 @@ and their implementation.
 |Dana | Dana | 50 | 
 |Demonhead | Demonhead | 0 | 500, 1K, 2K, Gold Crystal
 |Dragon | Dragon | 3 | 100, Gold Crystal, Scroll, 1-Up
+|Droplet | Droplet | 10 | 
 |EnemyFireball | EnemyFireball | 10
 |Fireball | Fireball | 50 | 
 |Fairy | Fairy | 10 |
@@ -192,6 +193,15 @@ reaches 10, but a very special Fairy variant, Princess Lihita, exits the room wh
 |--|--|--|--|
 |![](cells/44.png) Fairy|Left or Right|Any|None
 |![](cells/EE.png) Princess|Left or Right|Any|DropKey
+
+### Droplet
+
+Droplets are 8x8 sprites that spawn from a [Spawn point](Spawns) and serve as an obstacle or tool.  Droplets do not hurt or interact with Dana other than that hey prevent him from creating blocks in their position (just like any other object).  Dana can use droplets to extinguish Burns (flame) enemies.
+
+Spawn points generate droplets based upon **Droplet Rate** (how many ticks in between attempts to spawn a new droplet), **Droplet Chance** what % chance a droplet will spawn at any given opportunity (based on Droplet Rate), 
+and **Droplet Type** which determines what type of droplet is spawned.
+
+See [Droplets](Droplets) for more information about Droplet Types.
 
 ### Jack
 ![](cells/E5.png) Mighty Bomb Jack is an easter egg from the original NES game and can be 

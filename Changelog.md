@@ -1,4 +1,20 @@
 
+## **BETA 0.14** (2/20/21)
+* Fixed a bug in which salamanders destroying blocks would leave phantom object behind
+* When collision view is enabled, the current debug object now is shown with a white square around it
+* Fixed a level editor key binding collision;  In doors mode 'D' toggles door numbers while Shift+D sets the target room number of the door.
+* Fixed bug when Dana entered a warp room+x/y door after collecting a shrine/bonus room.
+* Fixed bug where Panel Monsters have no tile in editor if their direction is N.
+* Added water/slime/blood droplet support.   See [Droplets](Droplets) for more information.
+   * Added Droplet `GameObject`
+   * Added Droplet `ObjType`
+   * Added Enum `DropletType`
+   * Added DropletType, DropletRate, and DropletChance to `Spawn`
+   * Added support for sub-frame animations (16x16 tiles that are really 4 frames of 8x8 animation)
+   * Added arbitrary width/height support for `GameObject`'s.
+* Fixed editor bug that crashed the game if you deleted a spawn slot under certain conditions
+
+
 ## **BETA 0.13** (2/8/21)
 * Fixed issue with Cell Select palette in editor
 * Added `Layout.UseSFForBorders` which tells the game that parts of room's border are on the SFG layer and that it should render this as part of the title card/intro.
