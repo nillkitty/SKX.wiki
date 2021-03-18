@@ -5,7 +5,6 @@
 * Added ability to override starting life for a level
 * Added ability to edit all three lines of 'Thank you Dana' text per level
 * Added many more rooms
-* Compressed music data to significantly reduce size of game (with no noticeable difference)
 * Fixed bug in music code
 * Added the Blue Bell item, which summons Mighty Bomb Jack from the door
 * Fixed a bug with starting camera position
