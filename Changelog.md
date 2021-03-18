@@ -10,6 +10,7 @@
 * Fixed a bug with starting camera position
 * Fixed a bug that occurred when Dana started a room after dying holding a key that spawns in a random location
 * Added missing '1up' superscript when Dana gets 1-up from 10 fairies
+* Fixed bug in scroll with > 9 items
 
 ## **BETA 0.15** (2/27/21)
 * Added green slime droplets (hurts Dana/Adam)
