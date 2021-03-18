@@ -1,4 +1,23 @@
 
+## **BETA 0.16** (3/18/21)
+* Fixed a bug in doors mode
+* Added bubble bobble easter egg
+* Added ability to override starting life for a level
+* Added ability to edit all three lines of 'Thank you Dana' text per level
+* Added many more rooms
+* Compressed music data to significantly reduce size of game (with no noticeable difference)
+* Fixed bug in music code
+* Added the Blue Bell item, which summons Mighty Bomb Jack from the door
+* Fixed a bug with starting camera position
+* Fixed a bug that occurred when Dana started a room after dying holding a key that spawns in a random location
+* Added missing '1up' superscript when Dana gets 1-up from 10 fairies
+
+## **BETA 0.15** (2/27/21)
+* Added green slime droplets (hurts Dana/Adam)
+* Added pink droplets, which will collect items for Dana/Adam and errode dirt blocks from above
+* Blue and green droplets combine to form pink if they collide
+* Added 6 more rooms
+
 ## **BETA 0.14** (2/20/21)
 * Fixed a bug in which salamanders destroying blocks would leave phantom object behind
 * When collision view is enabled, the current debug object now is shown with a white square around it

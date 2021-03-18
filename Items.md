@@ -28,9 +28,10 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![76](cells/76.png) | `76` | Ash | Breakable block very fragile | `Solid` `Cascade`
 | ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
 | ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
+| ![15F](cells/15F.png) | `15F` | Toggle Block | Solid except when Dana/Adam is casting magic | `Solid` (sometimes)
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
+| ![173](cells/173.png) | `76` | Striped wall | Solid terrain | `Solid`
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
-
 
 
 ## **Core Gameplay Elements**
@@ -72,6 +73,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![10D](cells/10D.png) | `10D` | Reward 10K | 10,000 pts
 | ![10E](cells/10E.png) | `10E` | Reward 20K | 20,000 pts
 | ![10F](cells/10F.png) | `10F` | Reward 50K | 50,000 pts
+| ![16D](cells/16D.png) | `16D` | Ice Cream | 1,000,000 pts
+| ![16E](cells/16E.png) | `16E` | Green Popsicle | 500,000 pts
+| ![16F](cells/16F.png) | `16F` | Blue Popsicle | 100,000 pts
 
 
 ## **Power Ups**
@@ -166,6 +170,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 |--|--|--|--|--|
 | ![05](cells/05.png) | `5` | Mirror of Kameera | Decoration used often used in conjunction with spawn points.  Prevents Dana from building a block in that space. |  `Dense`
 | ![06](cells/06.png) | `6` | Bat / Window | Decoration that prevents Dana from creating a block in its place |  `Dense`
+| ![170](cells/170.png) | `170` | Pink Umbrella | Acts like open door | `Door`
+| ![171](cells/171.png) | `171` | Blue Umbrella | Acts like open door | `Door`
+
 
 ## **Decoration**
 | Item | Cell ID | Name | Description | Notes
