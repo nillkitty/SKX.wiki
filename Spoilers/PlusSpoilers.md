@@ -40,10 +40,10 @@ Seal | Name | Room | Location | Unlocks
 | ![132](../cells/132.png) | Seal of Chiron | Room 37 | Behind a panel monster | Rooms 3A-3F
 | ![133](../cells/133.png) | Seal of Comet | Room 44-45 | Take hidden second exit door in room 44 near top and collect seal in 45 | Rooms 4A-4F
 | ![136](../cells/136.png) | Seal of Eris | Room 57 | Kill all enemies | Rooms 5A-5F
-| ![13B](../cells/13B.png) | Seal of Sedna | Room 66 | TBA | Rooms 6A-6F
-| ![134](../cells/134.png) | Seal of Unity | Room 77 | TBA | Rooms 7A-7F
-| ![135](../cells/135.png) | Seal of Amtoudi | Room 88 | TBA | Rooms 8A-8F
-| ![15B](../cells/15b.png) | Seal of Cosmos  | Room 99 | TBA | Rooms 9A-9F
+| ![13B](../cells/13B.png) | Seal of Sedna | Room 66 | In the tail of the large crane | Rooms 6A-6F
+| ![134](../cells/134.png) | Seal of Unity | Room 77 | Hidden in the blocks | Rooms 7A-7F
+| ![135](../cells/135.png) | Seal of Amtoudi | Room 88 | In the sky | Rooms 8A-8F
+| ![15B](../cells/15b.png) | Seal of Cosmos  | Room 99 | In the open (use magic on mirror) | Rooms 9A-9F
 
 ## Cartouches
 Cartouche | Name | Room | Location | Unlocks
@@ -74,13 +74,13 @@ Item | Name | Room | Location | Unlocks
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 47 | Hidden in upper right
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 49 | Hidden in secret package in stone
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 58 | In the open
-| ![1C](../cells/1C.png) | Seal of Solomon | Room 62 | TBA
+| ![1C](../cells/1C.png) | Seal of Solomon | Room 62 | Hidden in the lower left
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 6F | TBA
-| ![1C](../cells/1C.png) | Seal of Solomon | Room 73 | TBA
+| ![1C](../cells/1C.png) | Seal of Solomon | Room 73 | In the open (entrance in room 62)
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 7A | TBA
-| ![1C](../cells/1C.png) | Seal of Solomon | Room 81 | TBA
+| ![1C](../cells/1C.png) | Seal of Solomon | Room 81 | Hidden in the lower left
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 90 | TBA
 | ![1C](../cells/1C.png) | Seal of Solomon | Room 9D | TBA
-| ![1C](../cells/1C.png) | Seal of Solomon | Room 100 | TBA
+| ![1C](../cells/1C.png) | Seal of Solomon | Room 100 | In the open (use magic on or touch all mirrors to unlock)
 
 

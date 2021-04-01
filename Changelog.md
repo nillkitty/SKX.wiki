@@ -1,4 +1,19 @@
 
+## **BETA 0.17** (3/25/21)
+* Adjusted speed of intro star circle to resemble NES
+(even though the speed of that intro is a product of
+CPU lag)
+* Implemented title screen
+* Partially implemented classic mode ending sequence
+* Fixed background pattern in several rooms not matching NES in both Plus and Classic
+* Compressed some existing music using a better OGG bit rate
+* Fixed bug offsetting room number when shown above doors
+* If a door is no longer a door the room number also disappears now
+* Fixed a bug when encountered when Adam ground-pounded certain types of blocks
+* Fixed a very serendipitous texture overflow bug in which Cell.TempBlock (`0x10000`) (used briefly to make a cell solid while Dana is creating a block there) was rendering as Tile `0x10000` (out of bounds) which manifested as being full of the last color in the texture (which worked fine until the last tile in the texture no longer empty).
+
+
+
 ## **BETA 0.16** (3/18/21)
 * Fixed a bug in doors mode
 * Added bubble bobble easter egg
