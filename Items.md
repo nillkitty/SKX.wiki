@@ -52,8 +52,8 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![12](cells/12.png) | `12` | Silver | 100 pts
 | ![13](cells/13.png) | `13` | Double Silver | 200 pts
 | ![14](cells/14.png) | `14` | Coin | 500 pts
-| ![0A](cells/0a.png) | `A` | Gold | 1,000 pts
-| ![0B](cells/0b.png) | `B` | Double Gold | 2,000 pts
+| ![0A](cells/0A.png) | `A` | Gold | 1,000 pts
+| ![0B](cells/0B.png) | `B` | Double Gold | 2,000 pts
 | ![0C](cells/0c.png) | `C` | Gold Coin | 5,000 pts
 | ![27](cells/27.png) | `27` | Copper | 5,100 pts
 | ![28](cells/28.png) | `28` | Opal | 9,900 pts
