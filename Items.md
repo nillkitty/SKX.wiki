@@ -28,7 +28,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![76](cells/76.png) | `76` | Ash | Breakable block very fragile | `Solid` `Cascade`
 | ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
 | ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
-| ![15F](cells/15F.png) | `15F` | Toggle Block | Solid except when Dana/Adam is casting magic | `Solid` (sometimes)
+| ![15F](cells/15f.png) | `15F` | Toggle Block | Solid except when Dana/Adam is casting magic | `Solid` (sometimes)
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![173](cells/173.png) | `76` | Striped wall | Solid terrain | `Solid`
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
@@ -52,17 +52,17 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![12](cells/12.png) | `12` | Silver | 100 pts
 | ![13](cells/13.png) | `13` | Double Silver | 200 pts
 | ![14](cells/14.png) | `14` | Coin | 500 pts
-| ![0A](cells/0A.png) | `A` | Gold | 1,000 pts
-| ![0B](cells/0B.png) | `B` | Double Gold | 2,000 pts
-| ![0C](cells/0C.png) | `C` | Gold Coin | 5,000 pts
+| ![0A](cells/0a.png) | `A` | Gold | 1,000 pts
+| ![0B](cells/0b.png) | `B` | Double Gold | 2,000 pts
+| ![0C](cells/0c.png) | `C` | Gold Coin | 5,000 pts
 | ![27](cells/27.png) | `27` | Copper | 5,100 pts
 | ![28](cells/28.png) | `28` | Opal | 9,900 pts
-| ![1E](cells/1E.png) | `1E` | Gold Star Coin | 10,000 pts
-| ![1F](cells/1F.png) | `1F` | Double Star Coin | 20,000 pts
+| ![1E](cells/1e.png) | `1E` | Gold Star Coin | 10,000 pts
+| ![1F](cells/1f.png) | `1F` | Double Star Coin | 20,000 pts
 | ![0D](cells/0D.png) | `D` | Double Gold Coin | 50,000 pts
 | ![20](cells/20.png) | `20` | Crane | 100,000 pts
 | ![21](cells/21.png) | `21` | Mighty Coin | 200,000 pts
-| ![1D](cells/1D.png) | `1D` | Gold Sphinx | 500,000 pts | `FirstTry` 
+| ![1D](cells/1d.png) | `1D` | Gold Sphinx | 500,000 pts | `FirstTry` 
 | ![22](cells/22.png) | `22` | King Tut | 1,000,000 pts
 | ![107](cells/107.png) | `107` | Reward 100 | 100 pts
 | ![108](cells/108.png) | `108` | Reward 200 | 200 pts
@@ -73,9 +73,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![10D](cells/10D.png) | `10D` | Reward 10K | 10,000 pts
 | ![10E](cells/10E.png) | `10E` | Reward 20K | 20,000 pts
 | ![10F](cells/10F.png) | `10F` | Reward 50K | 50,000 pts
-| ![16D](cells/16D.png) | `16D` | Ice Cream | 1,000,000 pts
-| ![16E](cells/16E.png) | `16E` | Green Popsicle | 500,000 pts
-| ![16F](cells/16F.png) | `16F` | Blue Popsicle | 100,000 pts
+| ![16D](cells/16d.png) | `16D` | Ice Cream | 1,000,000 pts
+| ![16E](cells/16e.png) | `16E` | Green Popsicle | 500,000 pts
+| ![16F](cells/16f.png) | `16F` | Blue Popsicle | 100,000 pts
 
 
 ## **Power Ups**
@@ -103,7 +103,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![19](cells/19.png) | `19` | | Blue Hourglass of Norm | Sets Dana's life to 10,000
 | ![1A](cells/1A.png) | `1A` | | Gold Hourglass of Norm | Sets Dana's life to 5,000
 | ![50](cells/50.png) | `50` | | Hourglass of Alexis | Destroys active spawn points
-| ![1B](cells/1B.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
+| ![1B](cells/1b.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
 | ![23](cells/23.png) | `23` | 500,000 | Gold Lamp | Gives Dana a 1-up | `FirstTry`
 | ![110](cells/110.png) | `110` | | Medicine of Mapros (dropped) | Gives Dana a 1-up | `FirstTry`
 | ![24](cells/24.png) | `24` | | Medicine of Mapros | Gives Dana a 1-up | `FirstTry`
@@ -122,7 +122,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | Item | Cell ID | Name | Description | Notes
 |--|--|--|--|--|
 | ![121](cells/121.png) | `121` | Key of Solomon | Ends the game 
-| ![1C](cells/1C.png) | `1C` | Seal of Solomon | Story Element | `Inventory` `Persistent`
+| ![1C](cells/1c.png) | `1C` | Seal of Solomon | Story Element | `Inventory` `Persistent`
 | ![2B](cells/2B.png) | `2B` | Page of Space | Story element | `Inventory` `Persistent`
 | ![2A](cells/2A.png) | `2A` | Page of Time | Story element | `Inventory` `Persistent`
 | ![2C](cells/2C.png) | `2C` | Shrine of Aries | Story element | `Inventory` `Shrine`
