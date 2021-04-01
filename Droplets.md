@@ -11,6 +11,8 @@ See [GameObjects](GameObjects) for the specific statistics on each DropletType a
 |--|--|--|--|
 |![](cells/15c.png) Water | 1.2 | 2 | 1.0x
 |![](cells/160.png) Frozen | 0.8 | 1 | 0.8x
+|![](cells/163.png) Toxic | 1.2 | 2 | 1.0x
+|![](cells/166.png) Corrosive | 1.2 | 2 | 1.0x
 
 ### All Types
 * Eventually absorb into the ground
@@ -23,3 +25,12 @@ See [GameObjects](GameObjects) for the specific statistics on each DropletType a
 
 ### Frozen Droplets (White)
 * Experience 80% of terminal velocity (falls slower)
+
+### Toxic Droplets (Green)
+* Hurts Dana/Adam if touched
+* Combining with water droplets creates corrosive droplets
+
+### Corrosive Droplets (Magenta)
+* Can be formed by mixing water and toxic droplets
+* Do *not* hurt Dana/Adam (toxins are diluted)
+* *Will* corrode dirt blocks directly under them after a short time
