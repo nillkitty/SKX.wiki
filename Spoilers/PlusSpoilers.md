@@ -43,7 +43,7 @@ Seal | Name | Room | Location | Unlocks
 | ![13B](../cells/13B.png) | Seal of Sedna | Room 66 | In the tail of the large crane | Rooms 6A-6F
 | ![134](../cells/134.png) | Seal of Unity | Room 77 | Hidden in the blocks | Rooms 7A-7F
 | ![135](../cells/135.png) | Seal of Amtoudi | Room 88 | In the sky | Rooms 8A-8F
-| ![15B](../cells/15b.png) | Seal of Cosmos  | Room 99 | In the open (use magic on mirror) | Rooms 9A-9F
+| ![15B](../cells/15b.png) | Seal of Cosmos  | Room 98 | In the open (find secret key) | Rooms 9A-9F
 
 ## Cartouches
 Cartouche | Name | Room | Location | Unlocks

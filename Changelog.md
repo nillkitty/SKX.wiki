@@ -1,4 +1,15 @@
 
+## **BETA 0.18** (4/20/21)
+* Added a keyboard controls in Object Mode to directly set direction (L/R/U/D/N)
+* Objects mode no longer allows Direction: None on items that don't support it
+* Added alternate behavior for sparkies, controlled using AltGraphics flag; 
+new behavior causes Sparkies to go through dirt blocks and other non-concrete walls
+* Generalized WallHugger to accept a collision test as a delegate rather than have variants
+for 'goes through tiles' and 'goes through dirt'.
+* Finished all normal (non-hex) rooms in plus mode (1 through 100)
+* Enemy fireballs now have a maximum life of 200 ticks (for really large rooms)
+* Fixed bug with shrine selection in editor
+
 ## **BETA 0.17** (3/25/21)
 * Adjusted speed of intro star circle to resemble NES
 (even though the speed of that intro is a product of
@@ -11,8 +22,6 @@ CPU lag)
 * If a door is no longer a door the room number also disappears now
 * Fixed a bug when encountered when Adam ground-pounded certain types of blocks
 * Fixed a very serendipitous texture overflow bug in which Cell.TempBlock (`0x10000`) (used briefly to make a cell solid while Dana is creating a block there) was rendering as Tile `0x10000` (out of bounds) which manifested as being full of the last color in the texture (which worked fine until the last tile in the texture no longer empty).
-
-
 
 ## **BETA 0.16** (3/18/21)
 * Fixed a bug in doors mode
