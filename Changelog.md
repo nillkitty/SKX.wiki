@@ -1,4 +1,8 @@
 
+## **BETA 0.18** (6/22/21)
+* Added another music track
+* Added more levels
+
 ## **BETA 0.18** (4/20/21)
 * Added a keyboard controls in Object Mode to directly set direction (L/R/U/D/N)
 * Objects mode no longer allows Direction: None on items that don't support it
