@@ -1,7 +1,7 @@
 In SKX, rooms are the fundamental unit of game design, 
 each room being a "level" in the game.
 
-#### Room Lookup
+### Room Lookup
 The data for a given room is loaded based on the room number, and the story the player is currently playing.
 
 When the game loads the data for a room the work directory 
@@ -12,7 +12,7 @@ If this file is found, it is used,  otherwise the internal [Bundle](Bundle) is
 checked for the room.  If the room is not found (which does not occur during normal gameplay), the engine
 will load a blank room (of the default size with a blank layout).
 
-#### Dimensions
+### Dimensions
 A standard SKX room is 17x14 cells, with the leftmost and rightmost columns being used for 
 the solid bounding blocks, the top row being used for a solid ceiling (usually hidden behind the HUD),
 and the bottom row also solid blocks.
@@ -21,21 +21,21 @@ Custom dimensions can be used, however rooms other than 17x14 will need to defin
 
 **Warning**:  Large room support is provided for specific scenarios and story arc progression.  SKX always renders the entire room to a buffer internally regardless of size and/or Dana's position, so the theoretical size of rooms is limited by the ability for the game to create this off-screen buffer.  It is not recommended to create areas larger than `40x40` as a single room.
 
-#### Wrapping
+### Wrapping
 By default, game objects (including Dana) will wrap around to the other side automatically if they leave the valid dimensions of the room.
 
 Exceptions are some classes of enemies which will disappear off bottom of the level without wrapping, and enemy projectiles which do not wrap.
 
 Unlike the NES version (which indexed into arbitrary data),  out-of-bounds accesses to the cell grid (e.g. Dana trying to create a block off the side of the level) are wrapped appropriately. 
 
-#### Background
+### Background
 The **background** is a tilemap used to construct the background visual layer of the level.   It holes one `Tile` per cell,  up to the cell dimensions of the world/room.
 
-#### Super Foreground
+### Super Foreground
 Similar to the background, the **super foreground** is a tilemap that, if present, is used to construct the super foreground
 layer which appears in front of all objects and terrain.  The super foreground is optional for a layout.
 
-#### Cell Grid
+### Cell Grid
 The **cell grid** (aka foreground) of the room contains an array of `Cell` values the correspond to the world-size grid of blocks in the level.
 `Cell.Empty` is empty space, with other values being terrain (blocks), items, keys, doors, decorations, and other items that
 are placed in the cell grid.   
@@ -59,28 +59,28 @@ automatically upon a room loading:
 4. Doors that Dana already has opened will be opened as part of the level start sequence.
 5. Spells may execute immediately upon level load which modify the layout before it is visible to the player.
 
-#### Other Properties
-##### Room Number
+### Other Properties
+#### Room Number
 Every room has a hexadecimal room number unique to the story it is a part of.  In most rooms the room number is well-known and visible on the title card, however some bonus, hidden, and finale rooms instead use room names which are shown instead.
 
 By default new game sessions begin on room 1.  The next room loaded is determined by the various "Next Room" properties of the current room.
 
-##### Room Name
+#### Room Name
 If a room name is provided, it is used instead of the room number.  If the room name is omitted, `ROOM xxx` is used as the room name, where `xxx` is the room's number in hexadecimal format.
 
-##### Shrine
+#### Shrine
 As in the original NES game, each room is part of a "Shrine" which is displayed on the title screen and in load game menus.  The shrine is stored as an integer from `0` to `0x25`.  The Classic story uses shrine `0x3D` (Solomon) for any value over `0xA` (Pieces), while other story types can use any shrine ID.
 
-##### Next Room Normal Exit
+#### Next Room Normal Exit
 Defines the room number Dana travels to when he exits the room normally.
 
-##### Next Room Secret Exit
+#### Next Room Secret Exit
 Defines the room number Dana travels to when he exits the room using a secret exit (see [Doors](Doors)).
 
-##### Next Room Gold Wing Exit
+#### Next Room Gold Wing Exit
 Defines the room number Dana travels to when he exits the room using a gold wing (see [Doors](Doors)).
 
-##### Music
+#### Music
 Determines which song is used for the room.
 
 | ID | Song |
@@ -88,7 +88,7 @@ Determines which song is used for the room.
 | 0 | Normal level
 | 1 | Hidden level
 
-##### Audio Effect
+#### Audio Effect
 Determines which dynamic audio effect is in use in the room.
 
 | ID | Name | Special Sauce

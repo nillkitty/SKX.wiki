@@ -5,14 +5,12 @@ SKX includes support for a type of obstacle called **Droplets**.
 * Droplets have a `DropletType` which determines their properties (see below)
 * All droplet types prevent Dana/Adam from creating blocks in the space occupied by droplets.
 
-See [GameObjects](GameObjects) for the specific statistics on each DropletType and its properties.
-
 | Droplet Type | Initial Speed | Rebound Ticks | Term Veloc Adjust
 |--|--|--|--|
 |![](cells/15c.png) Water | 1.2 | 2 | 1.0x
 |![](cells/160.png) Frozen | 0.8 | 1 | 0.8x
 |![](cells/163.png) Toxic | 1.2 | 2 | 1.0x
-|![](cells/166.png) Corrosive | 1.2 | 2 | 1.0x
+|![](cells/166.png) Magical | 1.2 | 2 | 1.0x
 
 ### All Types
 * Eventually absorb into the ground
@@ -30,7 +28,8 @@ See [GameObjects](GameObjects) for the specific statistics on each DropletType a
 * Hurts Dana/Adam if touched
 * Combining with water droplets creates corrosive droplets
 
-### Corrosive Droplets (Magenta)
+### Magical Droplets (Magenta)
 * Can be formed by mixing water and toxic droplets
-* Do *not* hurt Dana/Adam (toxins are diluted)
+* Will collect items, keys, and even exit the level for you (may be a good or bad thing!)
+* Do *not* hurt Dana/Adam
 * *Will* corrode dirt blocks directly under them after a short time

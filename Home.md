@@ -18,14 +18,14 @@
 * [Level Editor](LevelEditor)
 * [Level Select](LevelSelect)
 
-##### Mechanics
-* ![01](cells/01.png) [Levels and Layouts](Levels) 
-* ![05](cells/30.png) [Object Placement](ObjectPlacement)
-* ![03](cells/03.png) [Keys and Doors](Keys)
-* ![05](cells/05.png) [Spawns](Spawns)
-* ![05](cells/51.png) [Spells](Spells)
-* ![143](cells/143.png) [Camera](Camera)
-* ![144](cells/144.png) [Sound and Dynamic Audio Effects](Sound)
+##### Engine Mechanics
+* [Levels and Layouts](Levels) 
+* [Object Placement](ObjectPlacement)
+* [Keys and Doors](Keys)
+* [Spawns](Spawns)
+* [Spells](Spells)
+* [Camera](Camera)
+* [Sound and Dynamic Audio Effects](Sound)
 
 ##### Reference
 * [Items Reference](Items)
