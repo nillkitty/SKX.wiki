@@ -32,7 +32,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![15F](cells/15f.png) | `15F` | Toggle Block | Solid except when Dana/Adam has their wand out (Magic button held) | `Solid` (sometimes)
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![173](cells/173.png) | `76` | Striped wall | Solid terrain | `Solid`
-| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
+| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | (Easter Egg from NES version) Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
 
 
 ## **Core Gameplay Elements**
@@ -108,7 +108,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![25](cells/25.png) | `25` | | Medicine of Manos | Gives Dana a 5-up | `FirstTry`
 | ![26](cells/26.png) | `26` | | Gold Wing | Skips Dana ahead in the story upon exiting the room
 | ![51](cells/51.png) | `51` | | Mystery Spell | Invokes a location-specific magic spell
-| ![52](cells/52.png) | `52` | 500,000 | Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up | `FirstTry`
+| ![52](cells/52.png) | `52` | 500,000 | (Easter Egg from NES version) Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up | `FirstTry`
 | ![144](cells/144.png) | `144` | | Heart of A&nbsp;e&nbsp;s&nbsp;t&nbsp;h&nbsp;e&nbsp;t&nbsp;i&nbsp;c&nbsp;s | Turns on vapour mode
 | ![73](cells/73.png) | `73` | | Medicine of Sepulveda | Destroys enemies of classes 0 through 2
 | ![73](cells/193.png) | `193` | | Medicine of Nirvan | Destroys all breakable blocks
