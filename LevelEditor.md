@@ -61,13 +61,18 @@ Level mode is used to edit the grid cells that make up a room.   Each cell in th
 | ` (Tilde) | | Pulls open the cell picker
 | / | | Select dynamic audio effect
 | . | | Select music for level
+| Ctrl+Shift+F | | Find all instances (in all rooms in the story) of the selected item
+| Ctrl+Shift+N | | Go to the next room (sequentially) that contains the selected item
 | N | | Edit optional room name
 | P | | Toggle Dana/Adam character selection
 | m/M | | Change music selection
 | e/E | | Change music audio effect
 | x/X | | Increase/decrease level width
 | z/Z | | Increase/decrease level height
-| Ctrl+Shift+R | | Reset level size to 
+| Ctrl+Shift+R | | Reset level size to 17x14
+| Ctrl+8 | | Edit "Thank you" text line A
+| Ctrl+9 | | Edit "Thank you" text line A
+| Ctrl+0 | | Edit "Thank you" text line A
 | Bksp | | Clear layout and all objects
 
 
@@ -104,11 +109,14 @@ Object mode is used to edit the initial placement of objects in the level (where
 |  | Shift+Middle Click | Toggle Adam's direction  (add ctrl for both chars)
 | Space | Middle Click | Toggles or cycles through the object's **direction**.  Some objects only have Left/Right directions,  others have Up/Down/Left/Right as valid directions.
 | '/" | Mouse Wheel | Change the selected object's object **type**
-| 1/2/3/4 | | Change the selected object's **speed** to 1, 2, 3 4
-| 5 | | Toggles an enemy's **drops fairy** flag.  In the original NES game,  only object number 0 would drop a fairy (if it was killable).
-| 6 | | Toggles an enemy's **drops key** flag.   Keys dropped by enemies act like an unconfigured key (opens all doors).
-| 7 | | Toggles the **clockwise** flag for Sparkies (or makes Panel Monsters breath fire)
-| 8 | | Toggles the **alternate graphics** flags.   Goblins become Wizards,  Ghosts becomes Wyverns,  Demonheads become weird looking demonheads.   In the original NES game this was done based on the ROM bank (based on the room's graphics skin) but in SKX this can be changed on a per-enemy basis.
+| Shift+1/2/3/4 | | Change **speed** of selected spawn list item
+| Shift+5/6/7/8 | | Change **direction** of selected spawn list item to up/down/left/right (where supported)
+| Shift+0 | | Change **direction** of to none (where supported)
+| S | | Toggle **speed** of selected spawn list item
+| F | | Change **drop fairy** flag of selected spawn list item
+| K | | Change **drop key** flag of selected spawn list item
+| C | | Change **clockwise** flag of selected spawn list item (Sparkies only)
+| A | | Change **alternate graphics** flag of selected spawn list item
 
 ## **Keys Mode**
 Keys mode is used to link keys to doors.   Place keys and doors using layout mode first.
@@ -170,16 +178,21 @@ Each spawn point also has a **TTL** (time to live) which determines how long cer
 | ] | | **Next item** in the spawn list
 | Space | Middle Click | Change **direction** of selected spawn list item
 | '/" | Mouse Wheel | Cycle **type** of selected spawn list item 
-| 1/2/3/4 | | Change **speed** of selected spawn list item
-| 5 | | Change **drop fairy** flag of selected spawn list item
-| 6 | | Change **drop key** flag of selected spawn list item
-| 7 | | Change **clockwise** flag of selected spawn list item (Sparkies only)
-| 8 | | Change **alternate graphics** flag of selected spawn list item
+| Shift+1/2/3/4 | | Change **speed** of selected spawn list item
+| Shift+5/6/7/8 | | Change **direction** of selected spawn list item to up/down/left/right (where supported)
+| Shift+0 | | Change **direction** of to none (where supported)
+| S | | Toggle **speed** of selected spawn list item
+| F | | Change **drop fairy** flag of selected spawn list item
+| K | | Change **drop key** flag of selected spawn list item
+| C | | Change **clockwise** flag of selected spawn list item (Sparkies only)
+| A | | Change **alternate graphics** flag of selected spawn list item
 | z/Z | | Increase/decrease the **TTL** for spawn point
 | 0 | | Clears all **timing** bits
-| 9 | | Sets all **timing** bits
-| Shift+9 | | Sets every 2nd **timing** bit
-| Shift+0 | | Sets evert 4th **timing** bit
+| 1-8 | | Sets various **timing** bits presets
+| m/M | | Increase/decrease max instances
+| R | | Change droplet drop rate
+| Shift+C | | Change droplet chance
+| Y | | Change droplet type
 
 ## **Camera Mode**
 
