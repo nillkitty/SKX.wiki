@@ -6,6 +6,7 @@ Modified levels can be saved to the appropriate JSON file (in the current direct
 
 ## **Level Editor Modes**
 The current mode is shown in the HUD at the top-left.   A description of these modes and the mode-specific controls is below.
+
 | Key Binding | Mode | Description |
 |--|--|--|
 | L | Layout Mode | Used to edit blocks in the level layout
@@ -19,6 +20,7 @@ The current mode is shown in the HUD at the top-left.   A description of these m
 
 ## **Controls for all Modes**
 The following controls work in all level editor modes:
+
 | Key Binding | Description |
 |--|--|
 | F1 | Reset level and layout to the one on disk

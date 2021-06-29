@@ -9,7 +9,9 @@ The sounds, images, and music used in SKX remain copyright their respective owne
 Please support Tecmo by purchasing *Solomon's Key* for your favorite modern console's virtual arcade.
 
 ## SKX
-* SKXis maintained and originally written by [**Nill**](https://github.com/nillkitty).
-* Vaporwave mode music "*Suburban Temples Brand Activation Message*" provided royalty-free by **Water Features**
+* SKX is maintained and originally written by [**Nill**](https://github.com/nillkitty).
+* Inspiration (but unfortunately no code re-use) from [**OSK**](https://github.com/immortalx74/osked)
+* Thanks to **Ryan Chapman** for support and testing
 * Thanks to [**pellsson**](https://github.com/pellsson/nes_re) for the GDV formula
-* Thanks to Ryan Chapman for support and testing
+* Vaporwave mode music "*Suburban Temples Brand Activation Message*" provided royalty-free by **Water Features**
+* Songs *Action Park* and *Fur 'n Razorblades* by [**42/11**](http://soundcloud.com/42-11)

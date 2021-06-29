@@ -1,6 +1,7 @@
 Plus mode incorporates slightly modified versions of the original 52 rooms from Solomon's key with 200 additional rooms, new items, enemies, and gameplay mechanics.
 
 ### Story
+<blockquote>
 Dana Duchovney, the smallest wizard in the East, was sent to find and return his daughter, 
 and the stolen Key of Solomon in 1987 by Yutra, the king of the fairies. 
 Dana succeeded in his mission and, as you know, freed all of the captured fairies,
@@ -13,6 +14,7 @@ the underground facility that once thrived to its former state, and then some.
 Queen Lihita has asked you and Adam, your young apprentice, to once again find and return the
  Key of Solomon. Only this time, you must defeat Amarant and collect the rare powerful treasures
 they're using to revert space and time.
+</blockquote>
 
 ### Same old-Same old
 As you would imagine, Dana begins in Room 1 and moves forward through rooms, collecting
@@ -48,13 +50,12 @@ Other items of interest which may be required to complete your quest are:
 | Image | Description |
 |--|--|
 | ![1C](cells/1C.png) | Seals of Solomon are hidden throughout Constellation Space and are required to uncover certain hidden rooms.
-| ![6B](cells/6B.png) | Shrines are found in each quartet of rooms and unlock hidden rooms full of useful items.
+| ![6B](cells/6B.png) | Shrines are found in each quartet of rooms and each one unlocks a  hidden bonus room full of useful items.
 | ![13B](cells/13B.png) | Seals are found in some rooms which unlock entire sections of constellation space.
 
 
 ### Additional Notes
-At first Dana will find Constellation Space very familiar, but all is not the same after 30 years.
-Standardization and internal politics amongst the Goblins and Gargoyles (who use gold, in particular, for purposes beyond its
-typical uses) mean that Amarant has placed at least two (2) gold bells and a solid gold coin in 
-almost every room.
+At first Dana will find Constellation Space very familiar, but all is not the same after 30 years.  In addition
+to the new rooms to tackle, the old rooms will have some secret items and pathways to find.   Some rooms may hold 
+a completely different experience depending on whether it is Dana or Adam the enters.  
 

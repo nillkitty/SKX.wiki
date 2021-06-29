@@ -4,8 +4,8 @@
 * [Main Project Page](https://github.com/nillkitty/SKX) - Contains the latest project updates
 * [Installation](Installation) - How to install and run SKX
 * [Stories](Stories) - Game modes
-  * [Classic](Classic) - The Classic Adventure
   * [Classic+](Plus) - The Extended Adventure
+  * [Classic](Classic) - The Classic Adventure
   * [Rooms](Rooms) - Index of all Rooms in the game
   * More coming later...
 
