@@ -69,7 +69,7 @@ By default new game sessions begin on room 1.  The next room loaded is determine
 If a room name is provided, it is used instead of the room number.  If the room name is omitted, `ROOM xxx` is used as the room name, where `xxx` is the room's number in hexadecimal format.
 
 #### Shrine
-As in the original NES game, each room is part of a "Shrine" which is displayed on the title screen and in load game menus.  The shrine is stored as an integer from `0` to `0x25`.  The Classic story uses shrine `0x3D` (Solomon) for any value over `0xA` (Pieces), while other story types can use any shrine ID.
+As in the original NES game, each room is part of a "Shrine" which is displayed on the title screen and in load game menus.  The shrine is stored as an integer from `0` to `0x28`.  The Classic story uses shrine `0x3D` (Solomon) for any value over `0xA` (Pieces), while other story types can use any shrine ID.
 
 #### Next Room Normal Exit
 Defines the room number Dana travels to when he exits the room normally.
@@ -80,20 +80,28 @@ Defines the room number Dana travels to when he exits the room using a secret ex
 #### Next Room Gold Wing Exit
 Defines the room number Dana travels to when he exits the room using a gold wing (see [Doors](Doors)).
 
+### Initial Life Override
+A layout can define the initial life that Dana/Adam start the level with;  if not provided, the default is the standard 10,000 life.
+
 #### Music
 Determines which song is used for the room.
 
 | ID | Song |
 |--|--|
-| 0 | Normal level
-| 1 | Hidden level
+| 0 | Normal level (NES)
+| 1 | Hidden level (NES)
+| 2 | Easter egg
+| 3 | Puzzle/Bonus
+| 4 | Techno
 
 #### Audio Effect
 Determines which dynamic audio effect is in use in the room.
 
 | ID | Name | Special Sauce
 |--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
-| 0 | None | LF0=Life, LP1=Life\*2-1, LF1=Life\*-1.5
+| 0 | Normal | LF0=Life, LP1=Life\*2-1, LF1=Life\*-1.5
 | 1 | Special Room A | F0=dana.x, F1=dana.y, F2=0.75, LF0=Life\*-1, LF1=Life\*-1.5, LP1=Life\*2-1, LF2=Life\*-1.5
-| 2 | Special Room B | 
-| 3 | Special Room C | 
+| 2 | Special Room B | F0=Life F1=-Life F2=0.75 LF0=Life\*-1.5 LF1=Life\*-1.5 LP1=1-Life\*2 LF2=1-Life\*-2
+| 3 | Special Room C | F0=-Life F1=Life F2=0.75 LF0=Life\*-1.5 LF1=Life\*-1.5 LP1=1-Life\*2 LF2=1-Life\*-2
+| 4 | Special Hidden |
+| 5 | Full Volume | No processing
