@@ -98,12 +98,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![113](cells/113.png) | `113` | | Scroll (dropped) | Adds a slot onto Dana's spell scroll 
 | ![11](cells/11.png) | `11` | | Bell | Spawns a fairy at a door (if a door is accessible)
 | ![112](cells/112.png) | `112` | | Bell (dropped) | Spawns a fairy at a door (if a door is accessible)
-| ![17](cells/17.png) | `17` | | Half Jar Medicine of Edlem | Doubles Dana's life but also causes it to deplete twice as fast
-| ![18](cells/18.png) | `18` | | Full Jar Medicine of Edlem | Quintuples Dana's life but also causes it to deplete five times as fast
+| ![50](cells/50.png) | `50` | | Hourglass of Alexis | Sets Dana's life to 15,000
 | ![19](cells/19.png) | `19` | | Blue Hourglass of Norm | Sets Dana's life to 10,000
 | ![1A](cells/1A.png) | `1A` | | Gold Hourglass of Norm | Sets Dana's life to 5,000
-| ![50](cells/50.png) | `50` | | Hourglass of Alexis | Destroys active spawn points
-| ![1B](cells/1b.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
 | ![23](cells/23.png) | `23` | 500,000 | Gold Lamp | Gives Dana a 1-up | `FirstTry`
 | ![110](cells/110.png) | `110` | | Medicine of Mapros (dropped) | Gives Dana a 1-up | `FirstTry`
 | ![24](cells/24.png) | `24` | | Medicine of Mapros | Gives Dana a 1-up | `FirstTry`
@@ -112,10 +109,16 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![51](cells/51.png) | `51` | | Mystery Spell | Invokes a location-specific magic spell
 | ![52](cells/52.png) | `52` | 500,000 | Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up | `FirstTry`
 | ![144](cells/144.png) | `144` | | Heart of A&nbsp;e&nbsp;s&nbsp;t&nbsp;h&nbsp;e&nbsp;t&nbsp;i&nbsp;c&nbsp;s | Turns on vapour mode
-| ![71](cells/71.png) | `71` | | Medicine of Maronna | Destroys enemies of classes 0 and 1
 | ![73](cells/73.png) | `73` | | Medicine of Sepulveda | Destroys enemies of classes 0 through 2
-| ![72](cells/72.png) | `72` | | Medicine of Bertrand | Destroys enemies of classes 0 through 3 (all enemies)
+| ![73](cells/193.png) | `193` | | Medicine of Nirvan | Destroys all breakable blocks
+| ![71](cells/71.png) | `71` | | Medicine of Maronna | Destroys enemies of classes 0 and 1
+| ![1B](cells/1b.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
+| ![73](cells/194.png) | `194` | | Medicine of Chapman | Destroys all spawn point mirrors
+| ![73](cells/195.png) | `195` | | Medicine of Molasses | Slows down all enemies to speed 1
 | ![CF](cells/CF.png) | `CF` | | Medicine of Mr. Walkin | Thaws all frozen and iced blocks
+| ![72](cells/72.png) | `72` | | Medicine of Bertrand | Destroys all enemies
+| ![18](cells/18.png) | `18` | | Full Jar Medicine of Edlem | Quintuples Dana's life but also causes it to deplete five times as fast
+| ![17](cells/17.png) | `17` | | Half Jar Medicine of Edlem | Doubles Dana's life but also causes it to deplete twice as fast
 
 
 ## **The Secrets of Constellation Space**

@@ -1,4 +1,21 @@
 
+## **BETA 0.20** (6/24/21)
+* Added another music track
+* Added a 'slow' state to all enemies that did not have one
+* Keys, doors, and other 'non-items' no longer count toward the 'pickup count' statistic
+* Plus mode is now the default game type
+* New items:
+    * Added yellow jar - destroys all dirt bricks
+    * Added purple jar - destroys all spawn points
+    * Added dark blue jar - slows down all enemies to speed 1
+* Selected cell in editor now remembered between rooms (stored in save slot)
+* New Find functionality in Layout Mode:
+  * Ctrl+Shift+F to find all instances of the selected cell
+  * Ctrl+Shift+N to go to the next room (numerically, with wrap-around) containing the selected cell.
+  * Both functions search the embedded Bundle (and not any temporary .room save files not yet built) 
+* Replaced all purple hourglasses with purple jars
+* Purple hourglass now sets life to 15,000
+
 ## **BETA 0.19** (6/22/21)
 * Added another music track
 * Added more levels
