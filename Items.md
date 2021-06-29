@@ -19,6 +19,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![01](cells/00.png) | `0` | Empty | Empty space | `Empty`
 | ![01](cells/01.png) | `1` | Concrete | Solid block Dana can't break | `Solid`
 | ![02](cells/02.png) | `2` | Dirt | Block Dana can create or destroy using block magic | `Solid`
+| ![01](cells/01.png) | `20A` | Fake Concrete | Looks like concrete but acts like dirt | `Solid` 
 | ![29](cells/29.png) | `29` | Cracked Dirt | Result of Dana hitting a block of dirt with his head.  If hit again it will break apart | `Solid` `Cracked`
 | ![60](cells/60.png) | `60` | Concrete Trim A | Behaves just like a concrete block, used for room borders | `Solid`
 | ![61](cells/61.png) | `61` | Concrete Trim B | Behaves just like a concrete block, used for room borders | `Solid`
@@ -73,9 +74,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![10D](cells/10D.png) | `10D` | Reward 10K | 10,000 pts
 | ![10E](cells/10E.png) | `10E` | Reward 20K | 20,000 pts
 | ![10F](cells/10F.png) | `10F` | Reward 50K | 50,000 pts
-| ![16D](cells/16d.png) | `16D` | Ice Cream | 1,000,000 pts
-| ![16E](cells/16e.png) | `16E` | Green Popsicle | 500,000 pts
-| ![16F](cells/16f.png) | `16F` | Blue Popsicle | 100,000 pts
+| ![16D](cells/183.png) | `183` | Ice Cream | 1,000,000 pts
+| ![16E](cells/184.png) | `184` | Green Popsicle | 500,000 pts
+| ![16F](cells/185.png) | `185` | Blue Popsicle | 100,000 pts
 
 
 ## **Power Ups**
@@ -181,4 +182,3 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | Item | Cell ID | Name | Description | Notes
 |--|--|--|--|--|
 | ![143](cells/143.png) | `143` | Grass | Requires no watering
-| ![01](cells/01.png) | `20A` | Fake Concrete | Concrete that is not solid
