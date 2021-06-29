@@ -99,7 +99,6 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![11](cells/11.png) | `11` | | Bell | Spawns a fairy at a door (if a door is accessible)
 | ![112](cells/112.png) | `112` | | Bell (dropped) | Spawns a fairy at a door (if a door is accessible)
 | ![172](cells/172.png) | `172` | | Blue Bell | A town in Pennsylvania; Spawns a Mighty Bomb Jack at a door (if a door is accessible)
-
 | ![50](cells/50.png) | `50` | | Hourglass of Alexis | Sets Dana's life to 15,000
 | ![19](cells/19.png) | `19` | | Blue Hourglass of Norm | Sets Dana's life to 10,000
 | ![1A](cells/1A.png) | `1A` | | Gold Hourglass of Norm | Sets Dana's life to 5,000
