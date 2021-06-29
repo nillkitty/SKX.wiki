@@ -28,26 +28,28 @@ The following additional key bindings will be active whenever the debug HUD is s
 |--|--|--|--|
 | F1 | Restart level | Restart game | Record Demo
 | F2 | Increase life |  | Stop Demo Record
-| F4 | Switch story |  | Play Demo
+| F3 | Unlock camera | Lock camera | Play Demo for this room
+| F4 | Switch story |  | 
 | F5 | Open all doors | Set Life to 2200 | Next room
-| F6 | Turn off debug mode
-| F7 | Pause game  |
-| F8 | Fade In Test | Fade Out Test | Display GDV
+| F6 | Turn off debug mode |  | Toggle scale (+Shift for full screen)
+| F7 | Pause game  | | [Ctrl+Shift] Go to ending sequence
+| F8 | Hold to run while paused | | Display GDV
 | F9 | Single step paused game frame by frame |
-| F10 | Toggle collision view | Toggle selected game object for collision |
+| F10 | Toggle collision view | Toggle selected game object for collision | Switch character
 | F11 | Enter level editor (resets layout) | Enter level editor (preserves layout) | Go to Level Select
 | F12 | Kill Dana | Time Over |
-| U / H | Game Dev Variable A +/-
-| J / I | Game Dev Variable B +/-
-| K / O | Game Dev Variable C +/-
-| L / P | Game Dev Variable D +/-
-| M | Toggle music info
-| V | Toggle inventory info
-| S | Toggle spells info
-| R | Toggle routine counters on objects
-| T | Toggle timers on objects
-| B | Toggle hit boxes | Toggle hurt boxes
-| Y | Save Game Dev Variables
+| + | Vapor mode on | Vapor mode off | 
+| H | Debug Var A + | Debug Var A - | 
+| I | Debug Var B + | Debug Var B - | 
+| O | Debug Var C + | Debug Var C - | 
+| P | Debug Var D + | Debug Var D - | 
+| M | Toggle music info | Toggle magic info | 
+| V | Toggle inventory info | |
+| S | Toggle spells info | |
+| R | Toggle routine counters on objects | |
+| T | Toggle timers on objects | |
+| B | Toggle hit boxes | Toggle hurt boxes |
+| Y | Save Game Dev Variables | |
 
 ## Collision View
 Press F10 to toggle **Collision View**.   When collision view is active,  the following additional information is drawn to the gameplay area:
@@ -80,7 +82,7 @@ Additionally,  the selected collision view object (which can be selected by usin
 | Up Right | Yellow |
 | Object Center | Gray |
 
-**Game Dev Variables** refer to four general purpose integer variables (`Game.DevA` through `Game.DevD`) that can be used during development of the game code to tweak parameters in real time without recompiling and restarting the game.    If `Y` is pressed, the contents of the variables is saved to `dev.json` and if this file exists at startup,  the contents of the variables are automatically loaded from this file.  If the file is not present,  the variables all default to zero.
+**Debug Variables** refer to four general purpose integer variables (`Game.DevA` through `Game.DevD`) that can be used during development of the game code to tweak parameters in real time without recompiling and restarting the game.    If `Y` is pressed, the contents of the variables is saved to `dev.json` and if this file exists at startup,  the contents of the variables are automatically loaded from this file.  If the file is not present,  the variables all default to zero.
 
 ## Auto-Start
 You can enable auto-start using the `/d` command line argument.  Instead of
