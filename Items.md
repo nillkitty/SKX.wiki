@@ -20,16 +20,16 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![01](cells/01.png) | `1` | Concrete | Solid block Dana can't break | `Solid`
 | ![02](cells/02.png) | `2` | Dirt | Block Dana can create or destroy using block magic | `Solid`
 | ![01](cells/01.png) | `20A` | Fake Concrete | Looks like concrete but acts like dirt | `Solid` 
-| ![29](cells/29.png) | `29` | Cracked Dirt | Result of Dana hitting a block of dirt with his head.  If hit again it will break apart | `Solid` `Cracked`
+| ![29](cells/29.png) | `29` | Cracked Dirt | Result of Dana/Adam hitting a block of dirt with their head, or Adam ground pounding.  If hit again it will break apart | `Solid` `Cracked`
 | ![60](cells/60.png) | `60` | Concrete Trim A | Behaves just like a concrete block, used for room borders | `Solid`
 | ![61](cells/61.png) | `61` | Concrete Trim B | Behaves just like a concrete block, used for room borders | `Solid`
 | ![62](cells/62.png) | `62` | Concrete Trim C | Behaves just like a concrete block, used for room borders | `Solid`
 | ![63](cells/63.png) | `63` | Concrete Trim D | Behaves just like a concrete block, used for room borders | `Solid`
 | ![D6](cells/D6.png) | `D6` | Frozen | Frozen solid from a collision perspective, but Dana/Adam can thaw it using fire, and Dana can thaw it using many rapid successive attempts at block magic on it | `Solid` `Frozen`
 | ![76](cells/76.png) | `76` | Ash | Breakable block very fragile | `Solid` `Cascade`
-| ![142](cells/142.png) | `142` | Tile | Solid terrain | `Solid`
-| ![141](cells/141.png) | `141` | Wick | Solid for Dana but deflects fireballs and Sparkies | `Solid`
-| ![15F](cells/15f.png) | `15F` | Toggle Block | Solid except when Dana/Adam is casting magic | `Solid` (sometimes)
+| ![142](cells/142.png) | `142` | Drainage Tile | Solid terrain for ground-walkers but doesn't affect wall-huggers or droplets | `Solid`
+| ![141](cells/141.png) | `141` | Wick | Solid for ground-walkers but deflects wall-huggers, causing them to detach from the wall and continue flying | `Solid`
+| ![15F](cells/15f.png) | `15F` | Toggle Block | Solid except when Dana/Adam has their wand out (Magic button held) | `Solid` (sometimes)
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![173](cells/173.png) | `76` | Striped wall | Solid terrain | `Solid`
 | ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
