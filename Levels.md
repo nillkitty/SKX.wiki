@@ -19,7 +19,7 @@ and the bottom row also solid blocks.
 
 Custom dimensions can be used, however rooms other than 17x14 will need to define their own borders;  standard size rooms can also define their own borders by turning the `UseDefaultBorders` property off.   If `UseDefaultBorders` is true, and the room is `17x14`, then the first and last rows and columns are automatically replaced by the engine.
 
-**Warning**:  Large room support is provided for specific scenarios and story arc progression.  SKX always renders the entire room to a buffer internally regardless of size and/or Dana's position, so the theoretical size of rooms is limited by the ability for the game to create this off-screen buffer.  It is not recommended to create areas larger than `40x40` as a single room.
+**Warning**:  Large room support is provided for specific scenarios and story arc progression.  SKX always renders the entire room to a buffer internally regardless of size and/or Dana's position, so the theoretical size of rooms is limited by the ability for the game to create this off-screen buffer.  It is not recommended to create areas larger than `1000 cells^2` (e.g. 100x100, 200x500, ...) as a single room.
 
 ### Wrapping
 By default, game objects (including Dana) will wrap around to the other side automatically if they leave the valid dimensions of the room.
