@@ -32,7 +32,6 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![15F](cells/15f.png) | `15F` | Toggle Block | Solid except when Dana/Adam has their wand out (Magic button held) | `Solid` (sometimes)
 | ![00](cells/00.png) | `209` | Invisible block | Invisible solid block | `Solid` 
 | ![173](cells/173.png) | `76` | Striped wall | Solid terrain | `Solid`
-| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | (Easter Egg from NES version) Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
 
 
 ## **Core Gameplay Elements**
@@ -174,6 +173,7 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 |--|--|--|--|--|
 | ![05](cells/05.png) | `5` | Mirror of Kameera | Decoration used often used in conjunction with spawn points.  Prevents Dana from building a block in that space. |  `Dense`
 | ![06](cells/06.png) | `6` | Bat / Window | Decoration that prevents Dana from creating a block in its place |  `Dense`
+| ![53](cells/53.png) | `53` | Tecmo Rabbit Precursor | (Easter Egg from NES version) Indicates a Tecmo Bunny could appear in this spot later if Dana creates dust here | `Empty` `FirstTry`
 | ![170](cells/170.png) | `170` | Pink Umbrella | Acts like open door | `Door`
 | ![171](cells/171.png) | `171` | Blue Umbrella | Acts like open door | `Door`
 
