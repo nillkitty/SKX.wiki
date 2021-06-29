@@ -73,9 +73,9 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![10D](cells/10D.png) | `10D` | Reward 10K | 10,000 pts
 | ![10E](cells/10E.png) | `10E` | Reward 20K | 20,000 pts
 | ![10F](cells/10F.png) | `10F` | Reward 50K | 50,000 pts
-| ![16D](cells/183.png) | `183` | Ice Cream | 1,000,000 pts
-| ![16E](cells/184.png) | `184` | Green Popsicle | 500,000 pts
-| ![16F](cells/185.png) | `185` | Blue Popsicle | 100,000 pts
+| ![183](cells/183.png) | `183` | Ice Cream | 1,000,000 pts
+| ![184](cells/184.png) | `184` | Green Popsicle | 500,000 pts
+| ![185](cells/185.png) | `185` | Blue Popsicle | 100,000 pts
 
 
 ## **Power Ups**
@@ -98,6 +98,8 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![113](cells/113.png) | `113` | | Scroll (dropped) | Adds a slot onto Dana's spell scroll 
 | ![11](cells/11.png) | `11` | | Bell | Spawns a fairy at a door (if a door is accessible)
 | ![112](cells/112.png) | `112` | | Bell (dropped) | Spawns a fairy at a door (if a door is accessible)
+| ![172](cells/172.png) | `172` | Blue Bell | A town in Pennsylvania; Spawns a Mighty Bomb Jack at a door (if a door is accessible)
+
 | ![50](cells/50.png) | `50` | | Hourglass of Alexis | Sets Dana's life to 15,000
 | ![19](cells/19.png) | `19` | | Blue Hourglass of Norm | Sets Dana's life to 10,000
 | ![1A](cells/1A.png) | `1A` | | Gold Hourglass of Norm | Sets Dana's life to 5,000
@@ -110,11 +112,11 @@ Here is a brief explanation of some of the flags shown in the **Notes** columns:
 | ![52](cells/52.png) | `52` | 500,000 | (Easter Egg from NES version) Tecmo Rabbit Tangible | Gives Dana 500,000 points and a 1-up | `FirstTry`
 | ![144](cells/144.png) | `144` | | Heart of A&nbsp;e&nbsp;s&nbsp;t&nbsp;h&nbsp;e&nbsp;t&nbsp;i&nbsp;c&nbsp;s | Turns on vapour mode
 | ![73](cells/73.png) | `73` | | Medicine of Sepulveda | Destroys enemies of classes 0 through 2
-| ![73](cells/193.png) | `193` | | Medicine of Nirvan | Destroys all breakable blocks
+| ![193](cells/193.png) | `193` | | Medicine of Nirvan | Destroys all breakable blocks
 | ![71](cells/71.png) | `71` | | Medicine of Maronna | Destroys enemies of classes 0 and 1
 | ![1B](cells/1b.png) | `1B` | | Medicine of Meltona | Destroys all demonheads and salamandors (class 0)
-| ![73](cells/194.png) | `194` | | Medicine of Chapman | Destroys all spawn point mirrors
-| ![73](cells/195.png) | `195` | | Medicine of Molasses | Slows down all enemies to speed 1
+| ![194](cells/194.png) | `194` | | Medicine of Chapman | Destroys all spawn point mirrors
+| ![195](cells/195.png) | `195` | | Medicine of Molasses | Slows down all enemies to speed 1
 | ![CF](cells/CF.png) | `CF` | | Medicine of Mr. Walkin | Thaws all frozen and iced blocks
 | ![72](cells/72.png) | `72` | | Medicine of Bertrand | Destroys all enemies
 | ![18](cells/18.png) | `18` | | Full Jar Medicine of Edlem | Quintuples Dana's life but also causes it to deplete five times as fast
