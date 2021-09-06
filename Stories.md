@@ -2,10 +2,10 @@
 ## Stories
 
 ### [Classic](Classic)
-The original story; the 52 original levels with all of the original gameplay logic.  The story concludes after you uncover Solomon's Key after Room 48.
+The original story; the 53 original levels with all of the original gameplay logic.  The story concludes after you uncover Solomon's Key after Room 48.
 
 ### [Classic+](Plus)
-A massive expansion of the original story;  256 levels with new items and new enemies, incorporating the original 52 levels with updates, added secrets, and interesting new gameplay mechanics.
+A massive expansion of the original story;  170+ levels with new items and new enemies, incorporating the original 53 levels with updates, added secrets, and interesting new gameplay mechanics.
 
 See [differences between Classic and Plus](Comparison)
 
