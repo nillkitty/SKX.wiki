@@ -1,4 +1,4 @@
-Plus mode incorporates slightly modified versions of the original 52 rooms from Solomon's key with 200 additional rooms, new items, enemies, and gameplay mechanics.
+Plus mode incorporates slightly modified versions of the original 52 rooms from Solomon's key with 100+ additional rooms, new items, enemies, and gameplay mechanics.
 
 ### Story
 <blockquote>
