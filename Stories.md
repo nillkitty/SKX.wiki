@@ -1,10 +1,10 @@
 
-## Stories
+## Game Modes (Stories)
 
-### [Classic](Classic)
+### [Classic Mode](Classic)
 The original story; the 53 original levels with all of the original gameplay logic.  The story concludes after you uncover Solomon's Key after Room 48.
 
-### [Classic+](Plus)
+### [Plus Mode](Plus)
 A massive expansion of the original story;  170+ levels with new items and new enemies, incorporating the original 53 levels with updates, added secrets, and interesting new gameplay mechanics.
 
 See [differences between Classic and Plus](Comparison)
